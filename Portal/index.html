@@ -1,0 +1,534 @@
+<title>Reading Room</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="A student portal for a veterinary technician student, styled as a quiet library reading room with an owl mascot. Shows today's section, open and upcoming sections, course shelves with book spines, a card catalog of VTNE exam domains, flashcards as index cards, a study-log ledger, references, questions and career notes. Data comes from the student's Obsidian vault.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout concept: a reading room. Sidebar is the shelf-end card catalog; the main column is the desk.
+   One warm lamp glow marks whatever is active; everything else is parchment, sage, mauve and mist. */
+:root {
+  --bg: #F6F1E7; --paper: #FFFBF4; --raised: #FFFFFF;
+  --ink: #2A2F36; --ink-muted: #5B6168; --ink-on-tint: #2A2F36;
+  --ledge: #9C8667; --hairline: #E3DACB; --control-edge: #7A8A74;
+  --sage: #AAB7A2; --sage-soft: #DDE5D8; --mauve: #C8B6C6; --mauve-soft: #EBE2EA; --mist: #B0B7C6; --mist-soft: #E4E7EE;
+  --lamp: #F2C98A; --lamp-glow: rgba(242,201,138,.35); --plum: #5B4E72;
+  --ok-fg: #3F6B4C; --ok-bg: #DCEBDD; --soon-fg: #85561A; --soon-bg: #F6E6C4; --open-fg: #8F3F3F; --open-bg: #F7E1DF;
+  --shadow: 0 1px 2px rgba(42,47,54,.06), 0 6px 18px rgba(42,47,54,.07);
+  --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --body: "Figtree", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #1B1D22; --paper: #2A2E36; --raised: #333842; --ink: #ECE6DA; --ink-muted: #A9A69E; --ink-on-tint: #2A2F36;
+  --ledge: #8A7A66; --hairline: #3A3F49; --control-edge: #8C968A;
+  --sage: #B9C6B0; --sage-soft: #3A4A3C; --mauve: #CDBED0; --mauve-soft: #4A3F4C; --mist: #BFC6D3; --mist-soft: #3B4250;
+  --lamp: #F2C98A; --lamp-glow: rgba(242,201,138,.22); --plum: #B9A9D6;
+  --ok-fg: #9CC7A4; --ok-bg: #253529; --soon-fg: #E0B96B; --soon-bg: #3A3022; --open-fg: #E59A9A; --open-bg: #3A2727;
+  --shadow: 0 0 0 1px rgba(255,255,255,.06), 0 8px 20px rgba(0,0,0,.35);
+  color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #1B1D22; --paper: #2A2E36; --raised: #333842; --ink: #ECE6DA; --ink-muted: #A9A69E; --ink-on-tint: #2A2F36;
+  --ledge: #8A7A66; --hairline: #3A3F49; --control-edge: #8C968A;
+  --sage: #B9C6B0; --sage-soft: #3A4A3C; --mauve: #CDBED0; --mauve-soft: #4A3F4C; --mist: #BFC6D3; --mist-soft: #3B4250;
+  --lamp: #F2C98A; --lamp-glow: rgba(242,201,138,.22); --plum: #B9A9D6;
+  --ok-fg: #9CC7A4; --ok-bg: #253529; --soon-fg: #E0B96B; --soon-bg: #3A3022; --open-fg: #E59A9A; --open-bg: #3A2727;
+  --shadow: 0 0 0 1px rgba(255,255,255,.06), 0 8px 20px rgba(0,0,0,.35);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15.5px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+a { color: var(--plum); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+button { font: inherit; color: inherit; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-variation-settings: "SOFT" 80, "WONK" 1, "opsz" 72; }
+h2 { font-size: 1.45rem; font-variation-settings: "SOFT" 60, "opsz" 36; }
+h3 { font-size: 1.1rem; font-variation-settings: "SOFT" 30, "opsz" 18; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: .86em; }
+.eyebrow { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-muted); font-weight: 600; }
+.muted { color: var(--ink-muted); }
+
+.room { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100%; overflow-x: clip; }
+nav.catalog { position: sticky; top: env(safe-area-inset-top, 0px); align-self: start; height: calc(100dvh - env(safe-area-inset-top, 0px)); overflow-y: auto; padding-block: 22px 16px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: 12px; border-right: 1px solid var(--hairline); background: var(--bg); display: flex; flex-direction: column; gap: 6px; }
+.brand { display: flex; align-items: center; gap: 10px; padding: 4px 8px 16px; }
+.brand img { width: 40px; height: 40px; object-fit: contain; }
+.brand b { font-family: var(--display); font-weight: 600; font-size: 1.12rem; display: block; line-height: 1.1; }
+.brand small { color: var(--ink-muted); font-size: .76rem; }
+nav .tab { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; border: 0; background: transparent; padding: 9px 10px; border-radius: 10px; cursor: pointer; color: var(--ink); }
+nav .tab:hover { background: var(--paper); }
+nav .tab[aria-current="page"] { background: var(--paper); box-shadow: inset 3px 0 0 var(--lamp); font-weight: 600; }
+nav .tab .drawer { width: 22px; height: 14px; border: 1.5px solid var(--ledge); border-radius: 3px; position: relative; flex: none; }
+nav .tab .drawer::after { content: ""; position: absolute; left: 7px; right: 7px; top: 5px; height: 2px; background: var(--ledge); border-radius: 2px; }
+nav .tab .n { margin-left: auto; font-family: var(--mono); font-size: .74rem; color: var(--ink-muted); }
+nav .foot { margin-top: auto; padding: 12px 8px 0; font-size: .78rem; color: var(--ink-muted); border-top: 1px solid var(--hairline); }
+.themebtn { border: 1px solid var(--control-edge); background: transparent; border-radius: 999px; padding: 4px 10px; font-size: .78rem; cursor: pointer; margin-top: 8px; }
+
+main { padding-block: 26px 60px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); max-width: 1180px; width: 100%; min-width: 0; }
+main > section { display: none; }
+main > section.active { display: block; }
+.head { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: end; justify-content: space-between; margin-bottom: 22px; }
+.head p { margin: 4px 0 0; color: var(--ink-muted); max-width: 62ch; }
+
+/* owl */
+.owl-line { display: flex; gap: 14px; align-items: flex-start; margin-top: 14px; }
+.owl-line img { width: 64px; height: 64px; object-fit: contain; flex: none; animation: blink 7s infinite; }
+.bubble { position: relative; background: var(--paper); border: 1px solid var(--ledge); border-radius: 12px; padding: 10px 14px; font-family: var(--display); font-style: italic; font-size: 1.05rem; font-variation-settings: "SOFT" 40, "opsz" 17; max-width: 60ch; }
+.bubble::before { content: ""; position: absolute; left: -7px; top: 22px; width: 12px; height: 12px; background: var(--paper); border-left: 1px solid var(--ledge); border-bottom: 1px solid var(--ledge); transform: rotate(45deg); }
+.bubble .act { margin-top: 8px; font-family: var(--body); font-style: normal; font-size: .9rem; }
+@keyframes blink { 0%, 94%, 100% { filter: none; } 96% { filter: brightness(.92); } }
+
+/* cards and ledges */
+.card { background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; min-width: 0; }
+.lamp { position: relative; isolation: isolate; }
+.lamp::before { content: ""; position: absolute; inset: -40px -30px; background: radial-gradient(ellipse at 30% 20%, var(--lamp-glow), transparent 62%); z-index: -1; pointer-events: none; border-radius: 40px; }
+.ledge { border-bottom: 3px solid var(--ledge); box-shadow: 0 4px 6px -4px rgba(42,47,54,.25); padding-bottom: 14px; margin-bottom: 26px; }
+.grid { display: grid; gap: 18px; }
+.grid.two { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+.grid.three { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600; color: var(--ink-on-tint); background: var(--mist-soft); border: 1px solid transparent; }
+.chip.ok { color: var(--ok-fg); background: var(--ok-bg); }
+.chip.soon { color: var(--soon-fg); background: var(--soon-bg); }
+.chip.open { color: var(--open-fg); background: var(--open-bg); }
+.chip.ok::before, .chip.soon::before, .chip.open::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.chip.open::before { border-radius: 2px; } .chip.soon::before { border-radius: 2px; transform: rotate(45deg); width: 7px; height: 7px; }
+.stamp { display: inline-block; font-family: var(--mono); font-size: .8rem; padding: 2px 8px; border: 1px dashed currentColor; border-radius: 6px; transform: rotate(-1.5deg); }
+.btn { border: 1px solid var(--control-edge); background: var(--paper); border-radius: 10px; padding: 8px 14px; cursor: pointer; font-weight: 600; font-size: .9rem; }
+.btn.primary { background: var(--plum); color: #FFF9F0; border-color: var(--plum); }
+.btn.quiet { border-color: transparent; background: transparent; color: var(--plum); padding-inline: 6px; }
+.btn:focus-visible, .tab:focus-visible, .spine:focus-visible, .drawerhead:focus-visible, .flashcard:focus-visible, input:focus-visible { outline: 2px solid var(--plum); outline-offset: 2px; }
+.bar { height: 10px; background: var(--mist-soft); border-radius: 999px; position: relative; overflow: visible; }
+.bar > i { display: block; height: 100%; border-radius: 999px; background: var(--sage); }
+.bar > b { position: absolute; top: -4px; width: 2px; height: 18px; background: var(--ink-muted); border-radius: 1px; }
+.bar.weight > i { background: var(--mauve); }
+.hero-num { font-family: var(--display); font-size: 2.6rem; font-variation-settings: "SOFT" 80, "opsz" 60; line-height: 1; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--hairline); vertical-align: top; }
+th { font-size: .72rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-muted); font-weight: 600; }
+.scroll { overflow-x: auto; }
+ul.clean { list-style: none; margin: 0; padding: 0; }
+.todo li { display: grid; grid-template-columns: auto 1fr; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--hairline); align-items: start; }
+.todo .d { font-family: var(--mono); font-size: .8rem; color: var(--ink-muted); min-width: 64px; padding-top: 2px; }
+.plan { font-size: .93rem; }
+.plan p { margin: 6px 0; }
+.wl { color: var(--plum); border-bottom: 1px dotted var(--plum); }
+.timer { font-family: var(--mono); font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+
+/* shelves */
+.shelf { margin-bottom: 30px; }
+.shelf .meta { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: baseline; justify-content: space-between; margin-bottom: 10px; }
+.spines { display: flex; gap: 6px; align-items: flex-end; flex-wrap: wrap; padding: 0 6px 0 6px; }
+.spine { width: 46px; height: 150px; border-radius: 4px 4px 2px 2px; border: 1px solid var(--hairline); background: var(--paper); cursor: pointer; position: relative; display: flex; align-items: flex-end; justify-content: center; padding: 8px 0; box-shadow: inset -3px 0 6px -4px rgba(42,47,54,.25); transition: transform .18s ease; }
+.spine span { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--display); font-size: .82rem; font-variation-settings: "opsz" 12; max-height: 118px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-on-tint); }
+.spine .code { position: absolute; top: 6px; left: 0; right: 0; font-family: var(--mono); font-size: .62rem; text-align: center; color: var(--ink-on-tint); opacity: .8; }
+.spine.evergreen { background: var(--sage); border-color: var(--sage); height: 160px; }
+.spine.growing { background: var(--mist); border-color: var(--mist); }
+.spine.seed { background: var(--paper); }
+.spine.next { box-shadow: inset 0 6px 0 var(--lamp), inset -3px 0 6px -4px rgba(42,47,54,.25); }
+.spine.open-late { border-color: var(--open-fg); }
+.spine:hover, .spine[aria-expanded="true"] { transform: translateY(-6px); }
+.cover { margin: 14px 6px 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* catalog */
+.drawers { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.drawerbox { background: var(--paper); border-radius: 10px; box-shadow: var(--shadow); overflow: hidden; }
+.drawerhead { width: 100%; border: 0; background: var(--mauve-soft); text-align: left; padding: 12px 14px; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; align-items: center; color: var(--ink); }
+.drawerhead::after { content: ""; grid-column: 1 / -1; height: 4px; width: 46px; background: var(--ledge); border-radius: 2px; justify-self: center; opacity: .7; }
+.drawerbox[open] .drawerhead { background: var(--sage-soft); }
+.drawerbody { padding: 12px 14px 14px; display: none; }
+.drawerbox[open] .drawerbody { display: block; }
+.bars { display: grid; gap: 6px; margin: 8px 0; font-size: .8rem; }
+.bars .l { display: grid; grid-template-columns: 76px 1fr 44px; gap: 8px; align-items: center; }
+.catcard { border: 1px solid var(--hairline); border-radius: 8px; padding: 8px 10px; margin-top: 8px; background: var(--raised); }
+
+/* index cards */
+.deck-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.deck { text-align: left; border: 1px solid var(--control-edge); background: var(--paper); border-radius: 10px; padding: 12px 14px; cursor: pointer; }
+.flashcard { width: min(560px, 100%); aspect-ratio: 5 / 3; margin: 18px auto 0; perspective: 1200px; cursor: pointer; border: 0; background: transparent; padding: 0; display: block; }
+.flashcard .inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .5s; }
+.flashcard.flipped .inner { transform: rotateY(180deg); }
+.face { position: absolute; inset: 0; backface-visibility: hidden; background: var(--paper); border-radius: 10px; box-shadow: var(--shadow); padding: 22px 26px; display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--display); font-size: 1.15rem; font-variation-settings: "SOFT" 50, "opsz" 20; background-image: repeating-linear-gradient(to bottom, transparent 0 27px, color-mix(in srgb, var(--ledge) 22%, transparent) 27px 28px); transform: rotate(-.6deg); overflow: auto; }
+.face.back { transform: rotateY(180deg) rotate(.6deg); font-family: var(--body); font-size: 1rem; }
+.rate { display: flex; gap: 10px; justify-content: center; margin-top: 14px; flex-wrap: wrap; }
+
+/* ledger */
+.dots { display: grid; grid-template-columns: repeat(14, 1fr); gap: 6px; max-width: 520px; }
+.dot { aspect-ratio: 1; border-radius: 50%; border: 1.5px solid var(--ledge); background: transparent; }
+.dot.on { background: var(--sage); border-color: var(--sage); }
+.dot.plan { border-style: dashed; }
+.dot.today { outline: 2px solid var(--lamp); outline-offset: 1px; }
+.loglist li { padding: 10px 0; border-bottom: 1px solid var(--hairline); }
+details.plan-d summary { cursor: pointer; color: var(--plum); font-size: .88rem; }
+
+/* references and misc */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+.steps div { background: var(--paper); border-radius: 8px; padding: 10px; box-shadow: var(--shadow); font-size: .88rem; }
+.steps b { font-family: var(--display); display: block; font-size: 1.05rem; }
+input[type="search"], input[type="text"] { width: 100%; border: 1px solid var(--control-edge); border-radius: 10px; padding: 9px 12px; background: var(--raised); color: var(--ink); font: inherit; }
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: .9rem; box-shadow: var(--shadow); z-index: 20; }
+.topbar { display: none; }
+
+@media (max-width: 860px) {
+  .room { grid-template-columns: 1fr; }
+  nav.catalog { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--hairline); flex-direction: row; flex-wrap: wrap; padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 14px 10px; }
+  .brand { width: 100%; padding-bottom: 8px; }
+  nav .tab { width: auto; padding: 7px 10px; font-size: .9rem; }
+  nav .tab .drawer, nav .tab .n { display: none; }
+  nav .foot { display: none; }
+  .grid.two { grid-template-columns: 1fr; }
+  .spine { width: 40px; height: 130px; }
+  .dots { grid-template-columns: repeat(7, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .owl-line img { animation: none; }
+  .flashcard .inner { transition: none; }
+  .spine { transition: none; }
+}
+</style>
+
+<div class="room">
+  <nav class="catalog" aria-label="Rooms">
+    <div class="brand">
+      <img src="owl.png" alt="">
+      <div><b>Reading Room</b><small>RVT study portal</small></div>
+    </div>
+    <button class="tab" data-view="desk"><i class="drawer"></i>Today's desk</button>
+    <button class="tab" data-view="shelves"><i class="drawer"></i>Shelves<span class="n" id="n-shelves"></span></button>
+    <button class="tab" data-view="catalog"><i class="drawer"></i>Card catalog<span class="n" id="n-catalog"></span></button>
+    <button class="tab" data-view="cards"><i class="drawer"></i>Index cards<span class="n" id="n-cards"></span></button>
+    <button class="tab" data-view="ledger"><i class="drawer"></i>Study ledger<span class="n" id="n-ledger"></span></button>
+    <button class="tab" data-view="references"><i class="drawer"></i>Reference shelf</button>
+    <button class="tab" data-view="questions"><i class="drawer"></i>Questions desk<span class="n" id="n-questions"></span></button>
+    <button class="tab" data-view="career"><i class="drawer"></i>Career corner</button>
+    <div class="foot">
+      <div>Built from the vault on <span class="mono" id="gen"></span>.</div>
+      <div style="margin-top:4px">Rebuild: <span class="mono">python3 Portal/build_portal_data.py</span> or tell Claude "rebuild the portal".</div>
+      <button class="themebtn" id="themebtn" type="button">Theme: system</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="view-desk" aria-labelledby="h-desk">
+      <div class="head">
+        <div>
+          <div class="eyebrow" id="desk-week"></div>
+          <h1 id="h-desk">Today's desk</h1>
+          <div class="owl-line"><img src="owl.png" alt="Owl mascot"><div class="bubble" id="owl-greeting"></div></div>
+        </div>
+        <div class="card" style="padding:12px 16px;min-width:200px">
+          <div class="eyebrow">Sections mastered toward the VTNE</div>
+          <div class="row" style="align-items:baseline;gap:10px"><span class="hero-num" id="mastered"></span><span class="muted" id="mastered-of"></span></div>
+          <div class="bar" style="margin-top:8px"><i id="mastered-bar"></i></div>
+          <div class="muted" style="font-size:.8rem;margin-top:6px" id="streak-line"></div>
+        </div>
+      </div>
+
+      <div class="grid two">
+        <div style="display:grid;gap:18px;min-width:0">
+          <div class="card lamp" id="nextup"></div>
+          <div class="card" id="catchup"></div>
+          <div class="card" id="tonight"></div>
+          <div class="card" id="retrieve"></div>
+        </div>
+        <aside style="display:grid;gap:18px;align-content:start;min-width:0">
+          <div class="card">
+            <h3>To do</h3>
+            <p class="muted" style="margin:4px 0 8px;font-size:.88rem">Open and upcoming sections in one list, oldest first. Open means the target date passed and the note is not evergreen yet.</p>
+            <ul class="clean todo" id="todo"></ul>
+          </div>
+          <div class="card">
+            <h3>Session clock</h3>
+            <p class="muted" style="margin:4px 0 8px;font-size:.88rem">Twenty-five minutes on one section counts as a study day.</p>
+            <div class="row"><span class="timer" id="timer">25:00</span><button class="btn" id="timer-btn" type="button">Start</button><button class="btn quiet" id="timer-reset" type="button">Reset</button></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="view-shelves" aria-labelledby="h-shelves">
+      <div class="head"><div><div class="eyebrow">Semester 1</div><h1 id="h-shelves">Shelves</h1><p>One shelf per course. Each spine is a section note: sage when its exam is passed, mist while it is growing, paper while it is still a seed. The lamp band marks the next section in the pacing plan. Click a spine to pull it out.</p></div>
+        <div class="row" id="shelf-filters" role="group" aria-label="Filter sections"></div></div>
+      <div id="shelves"></div>
+    </section>
+
+    <section id="view-catalog" aria-labelledby="h-catalog">
+      <div class="head"><div><div class="eyebrow">What I need to learn</div><h1 id="h-catalog">Card catalog</h1><p>One drawer per VTNE exam domain. The mauve bar is how much of the exam the domain is worth; the sage bar is how much of your vault covers it. A heavy drawer with a short sage bar is where study time pays most.</p></div>
+        <div style="min-width:240px"><label class="sr-only" for="catsearch">Search topic notes</label><input type="search" id="catsearch" placeholder="Search topic notes"></div></div>
+      <div id="gaps" class="card" style="margin-bottom:18px"></div>
+      <div class="drawers" id="drawers"></div>
+    </section>
+
+    <section id="view-cards" aria-labelledby="h-cards">
+      <div class="head"><div><div class="eyebrow">Retrieval practice</div><h1 id="h-cards">Index cards</h1><p>Every flashcard in the vault, grouped by the note it lives in. Flip with a click or the space bar, rate with 1, 2 or 3. Ratings stay in this browser only; the Spaced Repetition plugin in Obsidian keeps the real schedule.</p></div></div>
+      <div id="decks" class="deck-grid"></div>
+      <div id="session" hidden>
+        <div class="row" style="justify-content:space-between"><div><span class="eyebrow" id="deck-name"></span> <span class="mono muted" id="deck-pos"></span></div><button class="btn quiet" id="deck-exit" type="button">Back to decks</button></div>
+        <button class="flashcard" id="flashcard" type="button" aria-live="polite"><div class="inner"><div class="face front" id="card-q"></div><div class="face back" id="card-a"></div></div></button>
+        <div class="rate"><button class="btn" data-rate="1" type="button">1 · Again</button><button class="btn" data-rate="2" type="button">2 · Hard</button><button class="btn primary" data-rate="3" type="button">3 · Good</button></div>
+        <div class="owl-line" style="justify-content:center"><img src="owl.png" alt=""><div class="bubble" id="owl-card">Flip it when you have said the answer out loud.</div></div>
+      </div>
+    </section>
+
+    <section id="view-ledger" aria-labelledby="h-ledger">
+      <div class="head"><div><div class="eyebrow">Reading-room ledger</div><h1 id="h-ledger">Study ledger</h1><p>What the trend looks like, not just the count. A filled dot is a day with your own entry in the study log; a dashed dot is a day the plan expects you off.</p></div></div>
+      <div class="grid three" style="margin-bottom:18px">
+        <div class="card"><h3>Last eight weeks</h3><div class="dots" id="dots" style="margin-top:10px"></div><div class="muted" style="font-size:.8rem;margin-top:8px" id="dots-legend"></div></div>
+        <div class="card"><h3>Seven-day check-in</h3><div id="checkin" style="margin-top:8px"></div></div>
+        <div class="card"><h3>Minutes</h3><div id="minutes" style="margin-top:8px"></div></div>
+      </div>
+      <div class="card"><h3>Daily notes</h3><ul class="clean loglist" id="loglist"></ul></div>
+    </section>
+
+    <section id="view-references" aria-labelledby="h-references">
+      <div class="head"><div><div class="eyebrow">Quick references</div><h1 id="h-references">Reference shelf</h1><p>The method, the tables and the reading list, each one click from here.</p></div></div>
+      <div class="card ledge"><h3>How to study a section</h3><div class="steps" style="margin-top:10px" id="steps"></div></div>
+      <div class="grid three" id="resources"></div>
+    </section>
+
+    <section id="view-questions" aria-labelledby="h-questions">
+      <div class="head"><div><div class="eyebrow">Inbox</div><h1 id="h-questions">Questions desk</h1><p>Drop a question while you study. Say "answer my questions" to Claude and the answer is written into the vault.</p></div></div>
+      <div class="grid two">
+        <div class="card"><h3>Open</h3><ul class="clean" id="q-open" style="margin-top:8px"></ul><h3 style="margin-top:18px">Answered</h3><ul class="clean" id="q-done" style="margin-top:8px"></ul></div>
+        <div class="card"><h3>Quick capture</h3><p class="muted" style="font-size:.88rem">Type it the way it came up. Copy puts a ready-made checklist line on your clipboard to paste under Open questions in Obsidian.</p><label class="sr-only" for="qcap">Question</label><input type="text" id="qcap" placeholder="why does the cat's heart rate drop under dex?"><div class="row" style="margin-top:10px"><button class="btn primary" id="qcopy" type="button">Copy for the inbox</button><a class="btn quiet" id="qopen" href="#">Open the inbox note</a></div></div>
+      </div>
+    </section>
+
+    <section id="view-career" aria-labelledby="h-career">
+      <div class="head"><div><div class="eyebrow">The why wall</div><h1 id="h-career">Career corner</h1><p>Interests and the roads to them. Nothing here is scored.</p></div></div>
+      <div class="grid three" id="career"></div>
+    </section>
+  </main>
+</div>
+
+<script src="portal-data.js"></script>
+<script>
+(function () {
+  const D = window.PORTAL_DATA || {};
+  const VAULT = 'RVT-Vault';
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const iso = d => { const z = new Date(d); z.setMinutes(z.getMinutes() - z.getTimezoneOffset()); return z.toISOString().slice(0, 10); };
+  const parse = s => { if (!s) return null; const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const days = (a, b) => Math.round((a - b) / 86400000);
+  const fmt = d => d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
+  const fmtLong = d => d.toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const obs = path => 'obsidian://open?vault=' + encodeURIComponent(VAULT) + '&file=' + encodeURIComponent(path.replace(/\.md$/, ''));
+  const wl = s => esc(s).replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (m, t, a) => '<span class="wl">' + esc(a || t) + '</span>');
+  const el = id => document.getElementById(id);
+  const ls = { get(k, f) { try { const v = localStorage.getItem(k); return v == null ? f : JSON.parse(v); } catch (e) { return f; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+  let toastT; const toast = m => { let t = document.querySelector('.toast'); if (!t) { t = document.createElement('div'); t.className = 'toast'; document.body.appendChild(t); } t.textContent = m; clearTimeout(toastT); toastT = setTimeout(() => t.remove(), 2600); };
+  const copy = async text => { try { await navigator.clipboard.writeText(text); toast('Copied. Paste it into Obsidian or into a Claude chat.'); } catch (e) { window.prompt && null; toast('Select and copy: ' + text); } };
+
+  const semStart = parse(D.semester?.start || '2026-11-09');
+  const pfEnd = parse(D.semester?.penn_foster_end || '2027-04-30');
+  const week = Math.floor(days(today, semStart) / 7) + 1;
+  const sections = (D.sections || []).filter(s => s.lesson > 0);
+  const byTarget = [...sections].sort((a, b) => (a.target || '9999').localeCompare(b.target || '9999'));
+  const open = byTarget.filter(s => s.status !== 'evergreen' && s.target && parse(s.target) < today);
+  const notDone = byTarget.filter(s => s.status !== 'evergreen');
+  const next = notDone[0];
+  const upcoming = notDone.filter(s => s.target && parse(s.target) >= today && days(parse(s.target), today) <= 7);
+  const mastered = sections.filter(s => s.status === 'evergreen').length;
+  const logs = D.logs || [];
+  const ownerDays = new Set(logs.filter(l => l.has_owner_entry || (l.minutes && l.minutes > 0)).map(l => l.date));
+  const lastOwner = [...ownerDays].sort().pop();
+  const quietDays = lastOwner ? days(today, parse(lastOwner)) : days(today, semStart);
+  const statusOf = s => {
+    if (s.status === 'evergreen') return { cls: 'ok', text: 'Passed' };
+    if (!s.target) return { cls: '', text: 'Unscheduled' };
+    const t = parse(s.target), n = days(t, today);
+    if (n < 0) return { cls: 'open', text: 'Open since ' + fmt(t) };
+    if (n === 0) return { cls: 'soon', text: 'Due today' };
+    if (n <= 7) return { cls: 'soon', text: 'Due ' + fmt(t) };
+    return { cls: 'ok', text: 'On track · ' + fmt(t) };
+  };
+  const chip = s => { const st = statusOf(s); return '<span class="chip ' + st.cls + '">' + esc(st.text) + '</span>'; };
+  const stamp = s => s.target ? '<span class="stamp">' + (statusOf(s).cls === 'open' ? 'OPEN ' : 'DUE ') + esc(s.target) + '</span>' : '';
+
+  // header counts
+  el('gen').textContent = D.generated || '';
+  el('n-shelves').textContent = mastered + '/' + sections.length;
+  el('n-catalog').textContent = (D.topics || []).length;
+  el('n-cards').textContent = (D.cards || []).length;
+  el('n-ledger').textContent = ownerDays.size + 'd';
+  el('n-questions').textContent = (D.questions?.open || []).length || '';
+
+  // theme
+  const themes = ['system', 'light', 'dark']; let theme = ls.get('theme', 'system');
+  const applyTheme = () => { if (theme === 'system') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = theme; el('themebtn').textContent = 'Theme: ' + theme; };
+  applyTheme(); el('themebtn').onclick = () => { theme = themes[(themes.indexOf(theme) + 1) % 3]; ls.set('theme', theme); applyTheme(); };
+
+  // routing
+  const views = ['desk', 'shelves', 'catalog', 'cards', 'ledger', 'references', 'questions', 'career'];
+  function show(v) {
+    if (!views.includes(v)) v = 'desk';
+    document.querySelectorAll('main > section').forEach(s => s.classList.toggle('active', s.id === 'view-' + v));
+    document.querySelectorAll('nav .tab').forEach(t => { if (t.dataset.view === v) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
+    if (location.hash.slice(1) !== v) history.replaceState(null, '', '#' + v);
+    window.scrollTo({ top: 0 });
+  }
+  document.querySelectorAll('nav .tab').forEach(t => t.onclick = () => show(t.dataset.view));
+  window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+
+  // ----- Today's desk -----
+  el('desk-week').textContent = 'Week ' + week + ' of Semester 1 · ' + fmtLong(today);
+  el('mastered').textContent = mastered; el('mastered-of').textContent = 'of ' + sections.length + ' sections';
+  el('mastered-bar').style.width = (100 * mastered / Math.max(1, sections.length)) + '%';
+  // streak: consecutive owner days allowing two rest days a week (any gap of 2 days or fewer keeps it)
+  let streak = 0; { const ds = [...ownerDays].sort().reverse(); let cur = today; for (const d of ds) { const g = days(cur, parse(d)); if (g <= 2) { streak++; cur = parse(d); } else break; } }
+  el('streak-line').textContent = streak ? 'Study streak: ' + streak + ' day' + (streak > 1 ? 's' : '') + ' (two rest days a week are free).' : 'Your notes are still here; the streak restarts with today\'s entry.';
+
+  const isMonday = today.getDay() === 1, isFirst = today.getDate() === 1, hour = new Date().getHours();
+  const greetings = [];
+  if (isMonday || isFirst) greetings.push('New week, clean slate. Want me to re-plan from today?');
+  if (quietDays >= 3 && next) greetings.push('Pick up ' + next.code + ' L' + String(next.lesson).padStart(2, '0') + ' where you left off: the note is waiting, with the questions to read for.');
+  if (hour >= 22) greetings.push('Late shift. Ten cards and a bookmark counts tonight.');
+  if (!greetings.length) greetings.push(next ? 'One section tonight: ' + next.name.replace(/^[A-Z0-9]+ L\d+ - /, '') + '. Start with three questions, then read.' : 'Every section is passed. Go celebrate.');
+  el('owl-greeting').innerHTML = esc(greetings[0]) + (isMonday || isFirst ? '<div class="act"><button class="btn" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(\'re-plan\').then(()=>alert)">Copy "re-plan" for Claude</button></div>' : '');
+  el('owl-greeting').querySelector('button')?.addEventListener('click', e => { e.preventDefault(); copy('re-plan'); });
+
+  // next up
+  if (next) {
+    const st = statusOf(next);
+    el('nextup').innerHTML = '<div class="eyebrow">Next up</div><h2 style="margin:4px 0 8px">' + esc(next.name) + '</h2>'
+      + '<div class="row">' + chip(next) + ' ' + stamp(next) + ' <span class="muted" style="font-size:.85rem">' + esc(next.course) + '</span></div>'
+      + '<p style="margin:12px 0 6px">' + esc(next.summary || '') + '</p>'
+      + '<p class="muted" style="font-size:.9rem;margin:0 0 12px">' + (next.has_notes ? 'Notes started. ' : 'No notes yet: write three questions under Before reading, then read with the note open. ') + (next.exam_ready ? 'Summary and five cards are in: this one is exam-ready.' : 'Exam when the note has a summary and at least five cards' + (next.card_count ? ' (' + next.card_count + ' so far).' : '.')) + '</p>'
+      + '<div class="row"><a class="btn primary" href="' + obs(next.path) + '">Open in Obsidian</a><button class="btn" type="button" id="start25">Start a 25-minute session</button></div>';
+    el('start25').onclick = () => { startTimer(); toast('Clock running. One section, one sitting.'); };
+  } else el('nextup').innerHTML = '<h2>Nothing left to study</h2><p>Every section is evergreen.</p>';
+
+  // catch-up plan
+  {
+    const remaining = notDone.length;
+    const finish = perWeek => { let d = new Date(today), n = 0; while (n < remaining) { d.setDate(d.getDate() + 1); const inCatchup = d >= parse('2026-12-21') && d <= parse('2026-12-27'); if (inCatchup) continue; if (perWeek === 2 ? (d.getDay() === 3 || d.getDay() === 6) : (d.getDay() === 1 || d.getDay() === 3 || d.getDay() === 6)) n++; } return d; };
+    const f2 = finish(2), f3 = finish(3);
+    const openWeekAgo = byTarget.filter(s => s.status !== 'evergreen' && s.target && days(today, parse(s.target)) > 7).length;
+    const cushion = d => days(pfEnd, d);
+    el('catchup').innerHTML = '<div class="eyebrow">Catch-up plan</div><h3 style="margin:4px 0 8px">' + open.length + ' section' + (open.length === 1 ? '' : 's') + ' open, ' + remaining + ' left in the semester</h3>'
+      + '<p class="muted" style="margin:0 0 10px;font-size:.9rem">Seven days ago: ' + openWeekAgo + ' open. Today: ' + open.length + '. The trend is what matters, and one evening moves it.</p>'
+      + '<div class="scroll"><table><thead><tr><th>Pace</th><th>Semester 1 done</th><th>Before Penn Foster\'s Apr 30</th></tr></thead><tbody>'
+      + '<tr><td>Current plan · 2 a week (Wed, Sat)</td><td class="mono">' + esc(iso(f2)) + '</td><td>' + (cushion(f2) >= 0 ? cushion(f2) + ' days of cushion' : Math.abs(cushion(f2)) + ' days over') + '</td></tr>'
+      + '<tr><td>Catch-up · 3 a week (Mon, Wed, Sat)</td><td class="mono">' + esc(iso(f3)) + '</td><td>' + (cushion(f3) >= 0 ? cushion(f3) + ' days of cushion' : Math.abs(cushion(f3)) + ' days over') + '</td></tr>'
+      + '</tbody></table></div>'
+      + '<p class="muted" style="font-size:.85rem;margin:8px 0 10px">The week of Dec 21 to 27 is the plan\'s own catch-up week and is skipped in both counts. The portal cannot rewrite the vault; the button copies the command for Claude.</p>'
+      + '<div class="row"><button class="btn primary" type="button" id="replan2">Copy "re-plan" for Claude</button><button class="btn" type="button" id="replan3">Copy "re-plan at 3 a week"</button><button class="btn quiet" type="button" id="minroutine">Bad week? Minimum routine</button></div>';
+    el('replan2').onclick = () => copy('re-plan'); el('replan3').onclick = () => copy('re-plan at three sections a week');
+    el('minroutine').onclick = () => { show('cards'); startDeck('Minimum routine', shuffle(D.cards || []).slice(0, 10)); };
+  }
+
+  // tonight's plan from today's log
+  {
+    const t = logs.find(l => l.date === iso(today)) || logs[0];
+    if (t && t.plan) {
+      const body = t.plan.split('\n').map(l => l.replace(/^>\s?/, '')).filter(l => l.trim()).map(l => '<p>' + wl(l.replace(/^- /, '')).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>') + '</p>').join('');
+      el('tonight').innerHTML = '<div class="eyebrow">Tonight\'s plan · from ' + esc(t.date) + (t.date !== iso(today) ? ' (latest log)' : '') + '</div><div class="plan" style="margin-top:6px">' + body + '</div><a class="btn quiet" style="margin-top:6px" href="' + obs(t.path) + '">Open today\'s log in Obsidian</a>';
+    } else el('tonight').innerHTML = '<div class="eyebrow">Tonight\'s plan</div><p>No plan written yet for today. Claude writes one into the study log every evening at 5:45 PM.</p>';
+  }
+
+  // retrieve first
+  {
+    const cards = D.cards || []; const recent = sections.filter(s => s.status === 'evergreen').slice(-1)[0];
+    el('retrieve').innerHTML = '<div class="eyebrow">Retrieve first</div><h3 style="margin:4px 0 8px">Ten minutes of cards before reading</h3><p class="muted" style="font-size:.9rem;margin:0 0 10px">Rereading feels productive; retrieving is what sticks. ' + cards.length + ' cards in the vault' + (recent ? ', the last section you passed was ' + esc(recent.name) + '.' : '.') + '</p><div class="row"><button class="btn" type="button" id="quick10">Ten random cards</button>' + (recent ? '<a class="btn quiet" href="' + obs(recent.path) + '">Teach back ' + esc(recent.code + ' L' + String(recent.lesson).padStart(2, '0')) + '</a>' : '') + '</div>';
+    el('quick10').onclick = () => { show('cards'); startDeck('Ten random cards', shuffle(cards).slice(0, 10)); };
+  }
+
+  // to-do
+  el('todo').innerHTML = [...open, ...upcoming].slice(0, 12).map(s => '<li><span class="d">' + esc(s.target) + '</span><div><a href="' + obs(s.path) + '">' + esc(s.name) + '</a><div style="margin-top:4px">' + chip(s) + '</div></div></li>').join('') || '<li><span class="d"></span><div class="muted">Nothing checked out. Pick a spine to start.</div></li>';
+
+  // timer
+  let tLeft = 25 * 60, tInt = null;
+  const paint = () => { el('timer').textContent = String(Math.floor(tLeft / 60)).padStart(2, '0') + ':' + String(tLeft % 60).padStart(2, '0'); };
+  function startTimer() { if (tInt) return; el('timer-btn').textContent = 'Pause'; tInt = setInterval(() => { tLeft--; paint(); if (tLeft <= 0) { clearInterval(tInt); tInt = null; el('timer-btn').textContent = 'Start'; toast('Twenty-five minutes. Write two lines in the log.'); } }, 1000); }
+  el('timer-btn').onclick = () => { if (tInt) { clearInterval(tInt); tInt = null; el('timer-btn').textContent = 'Start'; } else startTimer(); };
+  el('timer-reset').onclick = () => { clearInterval(tInt); tInt = null; tLeft = 25 * 60; paint(); el('timer-btn').textContent = 'Start'; };
+
+  // ----- Shelves -----
+  let filter = 'all';
+  const filters = [['all', 'All'], ['open', 'Open'], ['week', 'This week'], ['done', 'Passed']];
+  el('shelf-filters').innerHTML = filters.map(([k, l]) => '<button class="btn" type="button" data-f="' + k + '" aria-pressed="' + (k === filter) + '">' + l + '</button>').join('');
+  el('shelf-filters').onclick = e => { const b = e.target.closest('button'); if (!b) return; filter = b.dataset.f; el('shelf-filters').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderShelves(); };
+  function renderShelves() {
+    el('shelves').innerHTML = (D.courses || []).map(c => {
+      const secs = sections.filter(s => s.code === c.code);
+      const vis = secs.filter(s => filter === 'all' || (filter === 'open' && statusOf(s).cls === 'open') || (filter === 'week' && statusOf(s).cls === 'soon') || (filter === 'done' && s.status === 'evergreen'));
+      const expected = secs.filter(s => s.target && parse(s.target) <= today).length;
+      const first = secs[0]?.target, last = secs[secs.length - 1]?.target;
+      return '<div class="shelf"><div class="meta"><div><h2>' + esc(c.name) + '</h2><div class="muted" style="font-size:.85rem">' + esc(c.code) + ' · ' + secs.length + ' sections · targets ' + esc(first || '') + ' to ' + esc(last || '') + '</div></div>'
+        + '<div style="min-width:220px;flex:1;max-width:360px"><div class="row" style="justify-content:space-between;font-size:.8rem"><span>' + c.passed + ' of ' + c.sections + ' passed</span><span class="muted">plan says ' + expected + ' by today</span></div><div class="bar" style="margin-top:4px"><i style="width:' + (100 * c.passed / Math.max(1, c.sections)) + '%"></i><b style="left:calc(' + (100 * expected / Math.max(1, c.sections)) + '% - 1px)" title="Where the pacing plan expects you today"></b></div></div></div>'
+        + '<div class="ledge"><div class="spines" role="list">' + (vis.length ? vis.map(s => '<button class="spine ' + esc(s.status) + (s === next ? ' next' : '') + (statusOf(s).cls === 'open' ? ' open-late' : '') + '" type="button" role="listitem" data-path="' + esc(s.path) + '" aria-expanded="false" title="' + esc(s.name) + '"><span class="code">L' + String(s.lesson).padStart(2, '0') + '</span><span>' + esc(s.name.replace(/^[A-Z0-9]+ L\d+ - /, '')) + '</span></button>').join('') : '<div class="muted" style="padding:14px 4px">Nothing on this shelf matches the filter.</div>') + '</div><div class="cover" hidden></div></div></div>';
+    }).join('');
+  }
+  renderShelves();
+  el('shelves').addEventListener('click', e => {
+    const b = e.target.closest('.spine'); if (!b) return;
+    const shelf = b.closest('.shelf'); const cover = shelf.querySelector('.cover'); const wasOpen = b.getAttribute('aria-expanded') === 'true';
+    shelf.querySelectorAll('.spine').forEach(x => x.setAttribute('aria-expanded', 'false'));
+    if (wasOpen) { cover.hidden = true; return; }
+    b.setAttribute('aria-expanded', 'true');
+    const s = sections.find(x => x.path === b.dataset.path);
+    cover.hidden = false;
+    cover.innerHTML = '<div class="card' + (s === next ? ' lamp' : '') + '"><div class="row" style="justify-content:space-between"><h3>' + esc(s.name) + '</h3>' + stamp(s) + '</div><div class="row" style="margin-top:8px">' + chip(s) + '<span class="chip">' + esc(s.status) + '</span>' + (s.vtne_domain ? '<span class="chip">' + esc(s.vtne_domain) + '</span>' : '') + '</div><p style="margin:10px 0">' + esc(s.summary) + '</p><p class="muted" style="font-size:.88rem;margin:0 0 10px">' + (s.has_notes ? 'Notes written. ' : 'No notes yet. ') + (s.has_summary ? 'Summary written. ' : 'No summary yet. ') + s.card_count + ' flashcard' + (s.card_count === 1 ? '' : 's') + '.' + (s.exam_ready ? ' Exam-ready.' : '') + '</p><a class="btn primary" href="' + obs(s.path) + '">Open in Obsidian</a></div>';
+  });
+  el('shelves').addEventListener('keydown', e => { if (!e.target.classList.contains('spine')) return; const all = [...e.target.closest('.spines').querySelectorAll('.spine')]; const i = all.indexOf(e.target); if (e.key === 'ArrowRight' && all[i + 1]) all[i + 1].focus(); if (e.key === 'ArrowLeft' && all[i - 1]) all[i - 1].focus(); if (e.key === 'Escape') { e.target.setAttribute('aria-expanded', 'false'); e.target.closest('.shelf').querySelector('.cover').hidden = true; } });
+
+  // ----- Card catalog -----
+  const domains = (D.vtne_domains || []); const totalNotes = Math.max(1, (D.topics || []).length);
+  function renderCatalog(q) {
+    q = (q || '').toLowerCase();
+    const gaps = [...domains].map(d => ({ ...d, share: 100 * d.notes / totalNotes })).sort((a, b) => (b.weight - b.share) - (a.weight - a.share)).slice(0, 3);
+    el('gaps').innerHTML = '<div class="eyebrow">Where study time pays most</div><p style="margin:6px 0 0">' + gaps.map(g => '<b>' + esc(g.domain) + '</b> is ' + g.weight + '% of the exam and ' + Math.round(g.share) + '% of your notes').join('; ') + '. Most of Semester 1 feeds these through the anatomy and nursing courses, so the drawers fill as the courses do.</p>';
+    el('drawers').innerHTML = [...domains.map(d => ({ ...d, kind: 'domain' })), ...(D.supporting_areas || []).map(a => ({ domain: a.area, weight: 0, notes: a.notes, kind: 'support' }))].map((d, i) => {
+      const notes = (D.topics || []).filter(t => t.domain === d.domain && (!q || (t.name + ' ' + t.summary).toLowerCase().includes(q)));
+      if (q && !notes.length) return '';
+      return '<div class="drawerbox"' + (q ? ' open' : '') + '><button class="drawerhead" type="button" aria-expanded="' + (!!q) + '"><span style="font-family:var(--display);font-size:1.05rem">' + esc(d.domain) + '</span><span class="mono">' + (d.kind === 'domain' ? d.weight + '% of exam' : 'supporting') + '</span>'
+        + '<div class="bars" style="grid-column:1/-1"><div class="l"><span class="muted">Exam</span><div class="bar weight"><i style="width:' + (d.weight * 5) + '%"></i></div><span class="mono">' + (d.kind === 'domain' ? d.weight + '%' : '') + '</span></div><div class="l"><span class="muted">Your notes</span><div class="bar"><i style="width:' + Math.min(100, 100 * d.notes / totalNotes) + '%"></i></div><span class="mono">' + d.notes + '</span></div></div></button>'
+        + '<div class="drawerbody">' + (notes.length ? notes.map(t => '<div class="catcard"><div class="row" style="justify-content:space-between"><a href="' + obs(t.path) + '">' + esc(t.name) + '</a><span class="chip">' + esc(t.type) + ' · ' + esc(t.status) + '</span></div><div class="muted" style="font-size:.86rem;margin-top:4px">' + esc(t.summary) + '</div></div>').join('') : '<p class="muted" style="margin:4px 0">Empty drawer so far. Ask Claude for pre-questions when a lesson touches this domain, and the first card lands here.</p>') + '</div></div>';
+    }).join('');
+  }
+  renderCatalog('');
+  el('drawers').addEventListener('click', e => { const h = e.target.closest('.drawerhead'); if (!h) return; const box = h.parentElement; box.toggleAttribute('open'); h.setAttribute('aria-expanded', box.hasAttribute('open')); });
+  el('catsearch').addEventListener('input', e => renderCatalog(e.target.value));
+
+  // ----- Index cards -----
+  function shuffle(a) { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  const ratings = ls.get('ratings', {});
+  const decks = {}; (D.cards || []).forEach(c => (decks[c.source] = decks[c.source] || []).push(c));
+  el('decks').innerHTML = Object.entries(decks).sort((a, b) => b[1].length - a[1].length).map(([n, cs]) => { const again = cs.filter(c => ratings[c.q] === 1).length; return '<button class="deck" type="button" data-deck="' + esc(n) + '"><div style="font-family:var(--display);font-size:1.05rem">' + esc(n) + '</div><div class="muted" style="font-size:.85rem;margin-top:4px">' + cs.length + ' cards' + (again ? ' · ' + again + ' marked again' : '') + '</div></button>'; }).join('') || '<p class="muted">No flashcards in the vault yet. Ask Claude "make flashcards from" a note.</p>';
+  let deck = [], pos = 0, flipped = false;
+  function startDeck(name, cards) { deck = cards; pos = 0; el('deck-name').textContent = name; el('session').hidden = false; el('decks').hidden = true; paintCard(); }
+  function paintCard() { flipped = false; el('flashcard').classList.remove('flipped'); if (pos >= deck.length) { el('card-q').textContent = 'Deck done. ' + deck.length + ' cards retrieved.'; el('card-a').textContent = ''; el('deck-pos').textContent = ''; el('owl-card').textContent = deck.length >= 10 ? 'That counts as a study day. Write one line in the log.' : 'Short and done beats long and skipped.'; return; } const c = deck[pos]; el('card-q').textContent = c.q; el('card-a').textContent = c.a; el('deck-pos').textContent = (pos + 1) + ' / ' + deck.length + ' · ' + c.source; el('owl-card').textContent = 'Say the answer out loud, then flip.'; }
+  el('decks').onclick = e => { const b = e.target.closest('.deck'); if (b) startDeck(b.dataset.deck, shuffle(decks[b.dataset.deck])); };
+  el('deck-exit').onclick = () => { el('session').hidden = true; el('decks').hidden = false; };
+  el('flashcard').onclick = () => { flipped = !flipped; el('flashcard').classList.toggle('flipped', flipped); };
+  document.querySelector('.rate').onclick = e => { const b = e.target.closest('button'); if (!b || pos >= deck.length) return; const r = Number(b.dataset.rate); ratings[deck[pos].q] = r; ls.set('ratings', ratings); el('owl-card').textContent = r === 1 ? 'Good catch. Again in a minute is how it sticks.' : r === 2 ? 'Close. One more pass later tonight.' : 'Nod. Next.'; pos++; setTimeout(paintCard, 350); };
+  document.addEventListener('keydown', e => { if (el('session').hidden || !document.getElementById('view-cards').classList.contains('active')) return; if (e.key === ' ') { e.preventDefault(); el('flashcard').click(); } if (['1', '2', '3'].includes(e.key)) document.querySelector('.rate [data-rate="' + e.key + '"]').click(); });
+
+  // ----- Ledger -----
+  { const cells = []; for (let i = 55; i >= 0; i--) { const d = new Date(today); d.setDate(d.getDate() - i); const k = iso(d); cells.push('<div class="dot' + (ownerDays.has(k) ? ' on' : '') + (d.getDay() === 0 ? ' plan' : '') + (i === 0 ? ' today' : '') + '" title="' + k + (ownerDays.has(k) ? ' · studied' : '') + '"></div>'); } el('dots').innerHTML = cells.join(''); el('dots-legend').textContent = ownerDays.size + ' day' + (ownerDays.size === 1 ? '' : 's') + ' with your own entry since the vault began. Sundays are dashed: the plan has them off.'; }
+  { const ago = byTarget.filter(s => s.status !== 'evergreen' && s.target && days(today, parse(s.target)) > 7).length; el('checkin').innerHTML = '<div class="row" style="gap:18px"><div><div class="hero-num">' + ago + '</div><div class="muted" style="font-size:.8rem">open sections 7 days ago</div></div><div><div class="hero-num">' + open.length + '</div><div class="muted" style="font-size:.8rem">open today</div></div></div><p class="muted" style="font-size:.85rem;margin:8px 0 0">' + (open.length < ago ? 'Shrinking. Keep the same pace.' : open.length === ago ? 'Holding steady. One finished section tips it.' : 'Growing while no section is finished; that is what re-planning fixes.') + '</p>'; }
+  { const withMin = logs.filter(l => l.minutes); const tot = withMin.reduce((n, l) => n + l.minutes, 0); el('minutes').innerHTML = withMin.length ? '<div class="hero-num">' + tot + '</div><div class="muted" style="font-size:.8rem">minutes recorded across ' + withMin.length + ' logs</div>' : '<p class="muted" style="margin:0">No minutes recorded yet. The study-log template has a line for it; even a rough number makes the ledger useful.</p>'; }
+  el('loglist').innerHTML = logs.slice(0, 21).map(l => '<li><div class="row" style="justify-content:space-between"><a href="' + obs(l.path) + '" class="mono">' + esc(l.date) + '</a><span class="chip ' + (l.has_owner_entry ? 'ok' : '') + '">' + (l.has_owner_entry ? 'your entry' : 'plan only') + '</span></div>' + (l.plan ? '<details class="plan-d"><summary>Tonight\'s plan</summary><div class="plan">' + l.plan.split('\n').map(x => x.replace(/^>\s?/, '')).filter(x => x.trim()).map(x => '<p>' + wl(x.replace(/^- /, '')).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>') + '</p>').join('') + '</div></details>' : '') + '</li>').join('');
+
+  // ----- References -----
+  el('steps').innerHTML = [['Ask', 'three questions before reading'], ['Read', 'notes in your own words'], ['Dump', 'book closed, write what you know'], ['Fix', 'compare and correct'], ['Card', 'five flashcards minimum'], ['Teach', 'explain it to the owl'], ['Test', 'then the exam']].map(([b, t]) => '<div><b>' + b + '</b>' + t + '</div>').join('');
+  el('resources').innerHTML = (D.resources || []).map(r => '<div class="card"><h3><a href="' + obs(r.path) + '">' + esc(r.name) + '</a></h3><p class="muted" style="font-size:.9rem;margin:6px 0 0">' + esc(r.summary) + '</p></div>').join('');
+
+  // ----- Questions -----
+  const qo = D.questions?.open || [], qd = D.questions?.answered || [];
+  el('q-open').innerHTML = qo.length ? qo.map(q => '<li>' + wl(q) + '</li>').join('') : '<li class="muted">Nothing open. Good time to drop one in while you read.</li>';
+  el('q-done').innerHTML = qd.length ? qd.map(q => '<li>' + wl(q) + '</li>').join('') : '<li class="muted">Answered questions will collect here with a link to the note that holds the answer.</li>';
+  el('qopen').href = obs('00 Inbox/Questions for Claude.md');
+  el('qcopy').onclick = () => { const v = el('qcap').value.trim(); if (!v) { toast('Type the question first.'); return; } copy('- [ ] ' + v); };
+
+  // ----- Career -----
+  el('career').innerHTML = (D.career || []).map(c => '<div class="card"><h3><a href="' + obs(c.path) + '">' + esc(c.name) + '</a></h3><p class="muted" style="font-size:.9rem;margin:6px 0 0">' + esc(c.summary) + '</p></div>').join('') + '<div class="card"><h3>The exam at the end</h3><p class="muted" style="font-size:.9rem;margin:6px 0 0">The VTNE has 170 questions, 150 scored, across ten domains. The card catalog is built on the same ten, so by graduation the vault is the study guide.</p></div>';
+
+  show(location.hash.slice(1) || 'desk');
+})();
+</script>

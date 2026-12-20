@@ -1,7 +1,7 @@
 ---
 type: moc
 tags: [moc, rvt]
-updated: 2026-11-09
+updated: 2026-12-19
 summary: Front door of the vault. Start here.
 ---
 # 🏠 Home
@@ -17,6 +17,7 @@ Your RVT study vault. Everything is one or two clicks from here.
 > 6. End the night with `Ctrl/Cmd + P` → *Open today's daily note* and write two lines about what you covered and what's next.
 
 ## Start here
+- 🦉 **Student Portal:** [[Student Portal]] — the live dashboard: today's section, overdue and due dates, course progress, the VTNE map, flashcards and logs in one page
 - 🎓 **Now:** [[Introduction to Veterinary Technology MOC]] — Semester 1, your current course; every section has a note waiting
 - 📅 [[Semester 1 Pacing Plan]] — two sections a week, 1–2 hours a day, finish Semester 1 by March 24, 2027
 - 📖 [[How to Study a Section]] — the method: Ask → Read → Dump → Fix → Card → Teach → Test
