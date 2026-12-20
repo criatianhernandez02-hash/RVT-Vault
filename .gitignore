@@ -30,3 +30,8 @@ desktop.ini
 
 # Reading Room web app build output (rebuilt by GitHub Actions and by Portal/build_site.py)
 Portal/dist/
+
+# Penn Foster lesson files stay on each device: the repository is public.
+Attachments/Course Materials/**
+!Attachments/Course Materials/*/
+!Attachments/Course Materials/*/.gitkeep
