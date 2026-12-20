@@ -68,6 +68,7 @@ for rel, name, fm, body in notes:
     has_summary = bool(re.sub(r"<!--.*?-->", "", section(body, "Summary (three sentences, in my own words)"), flags=re.S).strip())
     own_cards = cards_from(section(body, "Flashcards"))
     notes_text = re.sub(r"<!--.*?-->", "", section(body, "Notes"), flags=re.S)
+    notes_text = "\n".join(l for l in notes_text.splitlines() if not l.lstrip().startswith(">"))  # callouts are Claude's, not the owner's notes
     has_notes = bool(re.sub(r"^\s*-\s*$", "", notes_text, flags=re.M).strip())
     sections.append({
         "code": code, "name": name, "path": rel,

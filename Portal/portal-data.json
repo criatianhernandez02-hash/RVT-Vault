@@ -101,7 +101,7 @@
    "summary": "Notes for Introduction to Veterinary Technology, section 3: Professional Behavior in the Veterinary Field.",
    "has_notes": false,
    "has_summary": false,
-   "card_count": 0,
+   "card_count": 12,
    "exam_ready": false
   },
   {
@@ -664,7 +664,7 @@
   {
    "domain": "Communication and Professional Support",
    "weight": 5,
-   "notes": 8
+   "notes": 9
   }
  ],
  "supporting_areas": [
@@ -733,6 +733,14 @@
    "domain": "Communication and Professional Support",
    "status": "growing",
    "summary": "Where technicians get continuing education (conferences, online, local in-person), the trade-offs of each, how employers typically support CE, and how to ask for that support."
+  },
+  {
+   "name": "Veterinary Ethics - Principles and Dilemmas",
+   "path": "02 Topics/Communication and Professional Support/Veterinary Ethics - Principles and Dilemmas.md",
+   "type": "topic",
+   "domain": "Communication and Professional Support",
+   "status": "seed",
+   "summary": "The ethical standards and oath a veterinary technician works under, the four bioethics principles, the common dilemmas (economic, behavioral, convenience and ethically indicated euthanasia; declawing), who decides, and where California law adds rules."
   },
   {
    "name": "Supervision Levels and Scope of Practice - California",
@@ -900,6 +908,66 @@
    "source": "Continuing Education Options and Employer Support"
   },
   {
+   "q": "According to the lesson, whose interests should guide a veterinary team member's actions first when a conflict arises?",
+   "a": "The patient's best interest, while balancing the needs of the client.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "Which organization publishes the Veterinary Technician's Oath?",
+   "a": "NAVTA (National Association of Veterinary Technicians in America).",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "Why is ethics described as a gray zone in veterinary practice?",
+   "a": "Because professional standards exist but cannot cover every situation, so individual judgment is still required.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "In an ethical dilemma over treatment or euthanasia, who makes the final decision?",
+   "a": "The veterinarian.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "What is the technician's role when they disagree with a treatment or euthanasia decision?",
+   "a": "Voice concerns, advocate for the patient, support the veterinarian's plan and stay within scope of practice.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "Define financial (economic) euthanasia.",
+   "a": "Euthanasia chosen primarily because the owner cannot afford treatment of a condition that could otherwise be treated.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "Define behavioral euthanasia.",
+   "a": "Euthanasia of a physically healthy animal because of severe, unmanageable behavior such as aggression toward people or extreme anxiety.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "Which bioethics principle means 'do no harm'?",
+   "a": "Non-maleficence.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "Which bioethics principle means actively acting for the patient's good?",
+   "a": "Beneficence.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "Which bioethics principle is about fairness and treating like cases alike?",
+   "a": "Justice.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "In veterinary medicine, to whom does the principle of autonomy usually transfer?",
+   "a": "To the owner or client, because the animal cannot speak for itself.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
+   "q": "What is the AVMA's position on elective feline declawing (onychectomy)?",
+   "a": "The AVMA discourages elective declawing; it has not banned it.",
+   "source": "Veterinary Ethics - Principles and Dilemmas"
+  },
+  {
    "q": "What four things may only a veterinarian do?",
    "a": "Diagnose, give a prognosis, prescribe, and perform surgery. (\"Diagnose, Prognose, Prescribe, Cut.\")",
    "source": "Supervision Levels and Scope of Practice - California"
@@ -923,6 +991,66 @@
    "q": "In a California emergency with no veterinarian available, what may an RVT do without a phone call, and what needs one?",
    "a": "Without: tourniquets/pressure bandages, oxygen, open an airway (incl. intubation), CPR. With direct communication (or written orders if unreachable): drugs and IV fluids for shock.",
    "source": "Supervision Levels and Scope of Practice - California"
+  },
+  {
+   "q": "According to the lesson, whose interests should guide a veterinary team member's actions first when a conflict arises?",
+   "a": "The patient's best interest, while balancing the needs of the client.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "Which organization publishes the Veterinary Technician's Oath?",
+   "a": "NAVTA (National Association of Veterinary Technicians in America).",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "Why is ethics described as a gray zone in veterinary practice?",
+   "a": "Because professional standards exist but cannot cover every situation, so individual judgment is still required.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "In an ethical dilemma over treatment or euthanasia, who makes the final decision?",
+   "a": "The veterinarian.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "What is the technician's role when they disagree with a treatment or euthanasia decision?",
+   "a": "Voice concerns, advocate for the patient, support the veterinarian's plan and stay within scope of practice.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "Define financial (economic) euthanasia.",
+   "a": "Euthanasia chosen primarily because the owner cannot afford treatment of a condition that could otherwise be treated.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "Define behavioral euthanasia.",
+   "a": "Euthanasia of a physically healthy animal because of severe, unmanageable behavior such as aggression toward people or extreme anxiety.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "Which bioethics principle means 'do no harm'?",
+   "a": "Non-maleficence.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "Which bioethics principle means actively acting for the patient's good?",
+   "a": "Beneficence.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "Which bioethics principle is about fairness and treating like cases alike?",
+   "a": "Justice.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "In veterinary medicine, to whom does the principle of autonomy usually transfer?",
+   "a": "To the owner or client, because the animal cannot speak for itself.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
+  },
+  {
+   "q": "What is the AVMA's position on elective feline declawing (onychectomy)?",
+   "a": "The AVMA discourages elective declawing; it has not banned it.",
+   "source": "IVT L03 - Professional Behavior in the Veterinary Field"
   },
   {
    "q": "Which four duties belong only to the veterinarian and are never delegated to a technician?",

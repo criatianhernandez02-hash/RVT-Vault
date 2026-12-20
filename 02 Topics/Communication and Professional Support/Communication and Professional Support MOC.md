@@ -2,7 +2,7 @@
 type: moc
 vtne_domain: Communication and Professional Support
 tags: [moc, rvt, communication]
-updated: 2026-11-09
+updated: 2026-12-19
 summary: Map for the communication and professional support domain (5 %): client and team communication, ethics, law, records, safety and practice operations.
 ---
 # Communication and Professional Support MOC
@@ -20,6 +20,7 @@ summary: Map for the communication and professional support domain (5 %): client
 - Professional wellbeing: compassion fatigue, burnout, continuing education
 
 ## Core notes
+- [[Veterinary Ethics - Principles and Dilemmas]]
 - [[Client Communication - Rapport and Recommendations]]
 - [[Veterinary Technician Credentials]]
 - [[Supervision Levels and Scope of Practice - California]]
