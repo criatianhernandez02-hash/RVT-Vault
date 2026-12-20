@@ -27,3 +27,6 @@ desktop.ini
 ~$*
 .vscode/
 .idea/
+
+# Reading Room web app build output (rebuilt by GitHub Actions and by Portal/build_site.py)
+Portal/dist/

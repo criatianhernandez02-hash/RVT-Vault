@@ -1,0 +1,23 @@
+{
+  "name": "Reading Room",
+  "short_name": "Reading Room",
+  "description": "RVT study portal: today's section, shelves, card catalog, flashcards and study ledger, built from the vault.",
+  "id": "/RVT-Vault/",
+  "start_url": "./#desk",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F1E7",
+  "theme_color": "#F6F1E7",
+  "lang": "en",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today's desk", "url": "./#desk", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Index cards", "url": "./#cards", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Shelves", "url": "./#shelves", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
