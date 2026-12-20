@@ -67,4 +67,15 @@ DIST.mkdir(parents=True)
 for name in ["owl.png", "portal-data.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]:
     shutil.copy2(SRC / name, DIST / name)
 (DIST / ".nojekyll").write_text("", encoding="utf-8")
+# interactive lessons: one folder per lesson, same wrapper, data inlined per lesson
+import json as _json
+lesson_tpl = (SRC / "lessons" / "lesson.html").read_text(encoding="utf-8") if (SRC / "lessons" / "lesson.html").exists() else ""
+for lj in sorted((SRC / "lessons").glob("*.json")):
+    meta = _json.loads(lj.read_text(encoding="utf-8"))
+    out = DIST / "lessons" / meta["id"]; out.mkdir(parents=True, exist_ok=True)
+    (out / "lesson-data.js").write_text("window.LESSON = " + _json.dumps(meta, ensure_ascii=False) + ";\n", encoding="utf-8")
+    shutil.copy2(SRC / "owl.png", out / "owl.png")
+    page = lesson_tpl.replace("<title>IVT Section 3 Lesson</title>", "<title>" + meta.get("title", "Lesson") + "</title>")
+    (out / "index.html").write_text(head.replace('href="manifest.webmanifest"', 'href="../../manifest.webmanifest"').replace('href="apple-touch-icon.png"', 'href="../../apple-touch-icon.png"').replace('href="icon-192.png"', 'href="../../icon-192.png"') + page + tail.replace("register('sw.js')", "register('../../sw.js', {scope: '../../'})"), encoding="utf-8")
+    print("built lesson", meta["id"])
 print(f"built Portal/dist (version {version})")

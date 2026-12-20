@@ -601,6 +601,8 @@ details.plan[open] summary::after { transform: rotate(-135deg); }
   const short = s => s.name.replace(/^[A-Z0-9]+ L\d+ - /, '');
   const code = s => s.code + ' L' + String(s.lesson).padStart(2, '0');
   const readiness = s => [!!s.has_notes, !!s.has_summary, s.card_count >= 5];
+  const LESSON_BASE = /github\.io$/.test(location.hostname) || location.protocol === 'file:' ? '' : 'https://criatianhernandez02-hash.github.io/RVT-Vault/';
+  const lessonFor = s => { const l = (D.lessons || {})[s.name]; return l ? { ...l, url: LESSON_BASE + l.url } : null; };
 
   $('vaultdate').textContent = 'Vault · ' + (D.generated ? fmt(parse(D.generated)) : '');
   const setPie = (id, p) => { const e = $(id); if (!e) return; if (p >= 100) e.classList.add('full'); else e.style.setProperty('--p', Math.round(p)); };
@@ -660,7 +662,7 @@ details.plan[open] summary::after { transform: rotate(-135deg); }
         + '<div class="mono">Section ' + next.lesson + ' · target ' + esc(next.target ? fmt(parse(next.target)) : '') + '</div>'
         + '<div style="margin:14px 0 4px"><div class="caps" style="--fill:var(--tint-deep)">' + r.map(x => '<b class="' + (x ? 'on' : '') + '"></b>').join('') + '</div><div class="capslbl">' + ['notes', 'summary', '5 cards'].map((l, i) => '<span>' + (r[i] ? '✓ ' : '') + l + '</span>').join('') + '</div></div>'
         + '<p style="margin:10px 0 14px;font-weight:500;font-size:14px">' + esc(next.summary || '') + '</p>'
-        + '<div class="pressrow"><a class="press primary" href="' + obs(next.path) + '">Open in Obsidian</a><button class="press" type="button" id="read25">Read for 25 min</button></div></div>';
+        + '<div class="pressrow">' + (lessonFor(next) ? '<a class="press primary" href="' + esc(lessonFor(next).url) + '">Study the lesson · ' + lessonFor(next).minutes + ' min</a><a class="press" href="' + obs(next.path) + '">Open in Obsidian</a>' : '<a class="press primary" href="' + obs(next.path) + '">Open in Obsidian</a>') + '<button class="press" type="button" id="read25">Read for 25 min</button></div></div>';
       $('read25').onclick = () => openTimer(next);
     } else $('nextup').innerHTML = '<div class="tile" style="' + tintVars('sage') + '"><h2>Nothing left to read</h2></div>';
 
@@ -765,7 +767,7 @@ details.plan[open] summary::after { transform: rotate(-135deg); }
       course.querySelectorAll('.book').forEach(x => x.setAttribute('aria-expanded', 'false'));
       if (was) { pulled.classList.remove('open'); return; }
       b.setAttribute('aria-expanded', 'true'); const s = sections.find(x => x.path === b.dataset.sec); const r = readiness(s);
-      pulled.firstElementChild.innerHTML = '<div class="pulledcard"><div class="head" style="margin-bottom:6px"><h2>' + esc(s.name) + '</h2><span class="mono">' + esc(s.target ? fmt(parse(s.target)) : '') + '</span></div><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">' + (s.vtne_domain ? '<span class="chip"><i style="--dot:var(--tint-deep)"></i>' + esc(s.vtne_domain) + '</span>' : '') + '<span class="chip">' + (s.status === 'evergreen' ? 'Passed' : s.status === 'growing' ? 'Growing' : 'Seed') + '</span></div><p style="margin:0 0 12px;font-weight:500">' + esc(s.summary || '') + '</p><div class="caps" style="--fill:var(--tint-deep)">' + r.map(x => '<b class="' + (x ? 'on' : '') + '"></b>').join('') + '</div><div class="capslbl">' + ['notes', 'summary', s.card_count + ' cards'].map(x => '<span>' + esc(x) + '</span>').join('') + '</div><div class="pressrow" style="margin-top:16px"><a class="press sm primary" href="' + obs(s.path) + '">Open in Obsidian</a><button class="press sm" type="button" data-pq="' + esc(s.name) + '">Pre-questions</button></div></div>';
+      pulled.firstElementChild.innerHTML = '<div class="pulledcard"><div class="head" style="margin-bottom:6px"><h2>' + esc(s.name) + '</h2><span class="mono">' + esc(s.target ? fmt(parse(s.target)) : '') + '</span></div><div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">' + (s.vtne_domain ? '<span class="chip"><i style="--dot:var(--tint-deep)"></i>' + esc(s.vtne_domain) + '</span>' : '') + '<span class="chip">' + (s.status === 'evergreen' ? 'Passed' : s.status === 'growing' ? 'Growing' : 'Seed') + '</span></div><p style="margin:0 0 12px;font-weight:500">' + esc(s.summary || '') + '</p><div class="caps" style="--fill:var(--tint-deep)">' + r.map(x => '<b class="' + (x ? 'on' : '') + '"></b>').join('') + '</div><div class="capslbl">' + ['notes', 'summary', s.card_count + ' cards'].map(x => '<span>' + esc(x) + '</span>').join('') + '</div><div class="pressrow" style="margin-top:16px">' + (lessonFor(s) ? '<a class="press sm primary" href="' + esc(lessonFor(s).url) + '">Study the lesson</a>' : '') + '<a class="press sm' + (lessonFor(s) ? '' : ' primary') + '" href="' + obs(s.path) + '">Open in Obsidian</a><button class="press sm" type="button" data-pq="' + esc(s.name) + '">Pre-questions</button></div></div>';
       pulled.classList.add('open');
     });
     $('shelves').addEventListener('click', e => { const pq = e.target.closest('[data-pq]'); if (pq) copy('pre-questions for ' + pq.dataset.pq, 'Copied. Say it to Claude and the questions land in the note.'); });

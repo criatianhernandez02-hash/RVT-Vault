@@ -17,6 +17,7 @@ source: Penn Foster VET103LB, section 696568: Professional Behavior in the Veter
 > **Course:** [[Introduction to Veterinary Technology MOC|Introduction to Veterinary Technology]]
 > **Section:** 3 of 8 · Penn Foster section 696568
 > **Target:** Wed Nov 18, 2026 · Penn Foster's 6-month date: Sun Nov 15, 2026
+> **Interactive lesson (Claude):** *Ethics in the Exam Room*, about 28 minutes: watch, check, decide, test, rewrite. Open it from the Reading Room's Today's desk or the link Claude sent; source in `Portal/lessons/`.
 > **Textbook pages / media:** Module 3 parts 03-05 *Learn: Ethical Concerns & Professionalism* (page + Jake's 2-minute audio story) and 03-06 *Research: Ethical Dilemmas in Veterinary Medicine* (ungraded exploration). Files: `Attachments/Course Materials/IVT/IVT L03 - 03-05 Learn - Ethical Concerns and Professionalism.html`, `…/IVT L03 - 03-05 Jake's Story (audio).mp3`, `…/IVT L03 - 03-06 Research - Ethical Dilemmas in Veterinary Medicine.html` (kept out of git; parts 03-01 to 03-04 not received yet)
 
 ## Before reading

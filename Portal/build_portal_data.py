@@ -131,7 +131,17 @@ VTNE = [("Animal Care and Nursing", 20), ("Pharmacy and Pharmacology", 13), ("Su
         ("Laboratory Procedures", 9), ("Dentistry", 7), ("Emergency and Critical Care", 7), ("Pain Management and Analgesia", 7),
         ("Diagnostic Imaging", 6), ("Communication and Professional Support", 5)]
 
+lessons = {}
+for lj in sorted((ROOT / "Portal" / "lessons").glob("*.json")):
+    try:
+        meta = json.loads(lj.read_text(encoding="utf-8"))
+        if meta.get("note") and meta.get("id"):
+            lessons[meta["note"]] = {"id": meta["id"], "title": meta.get("title", ""), "minutes": meta.get("estimated_minutes", 0), "url": "lessons/" + meta["id"] + "/"}
+    except Exception:
+        pass
+
 data = {
+    "lessons": lessons,
     "generated": datetime.date.today().isoformat(),
     "semester": {"start": "2026-11-09", "plan_finish": "2027-03-24", "penn_foster_end": "2027-04-30"},
     "courses": [courses[c] for c in course_order if c in courses],

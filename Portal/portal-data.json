@@ -1,4 +1,12 @@
 {
+ "lessons": {
+  "IVT L03 - Professional Behavior in the Veterinary Field": {
+   "id": "ivt-l03",
+   "title": "Ethics in the Exam Room",
+   "minutes": 28,
+   "url": "lessons/ivt-l03/"
+  }
+ },
  "generated": "2026-12-20",
  "semester": {
   "start": "2026-11-09",
