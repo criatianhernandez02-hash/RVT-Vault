@@ -7,7 +7,7 @@
    "url": "lessons/ivt-l03/"
   }
  },
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "semester": {
   "start": "2026-11-09",
   "plan_finish": "2027-03-24",
@@ -1117,6 +1117,14 @@
   }
  ],
  "logs": [
+  {
+   "date": "2026-12-20",
+   "path": "05 Study Log/2026-12-20.md",
+   "course": "Introduction to Veterinary Technology",
+   "minutes": null,
+   "has_owner_entry": false,
+   "plan": "> - **Section:** [[IVT L03 - Professional Behavior in the Veterinary Field]] · target 2026-11-18 (32 days overdue)\n> - **Tonight:** Sunday is rest or catch-up, and today was already a real study day: you sent the Section 3 material, so the note now holds pre-questions, a plain-language digest, 14 key terms, 12 draft cards and the interactive lesson *Ethics in the Exam Room* (about 28 minutes, open from Today's desk in the Reading Room). If there's an evening in you, take the lesson through its test and then write three sentences of your own under *Summary*; that plus editing the cards makes L03 exam-ready. Tomorrow starts the plan's catch-up week (Dec 21 to 27, no new sections), the best stretch of the semester to clear the IVT backlog. The dates still need one sentence from you: tell Claude **\"re-plan\"** and every target is recomputed from today, two a week, still finishing before Penn Foster's April 30; or name a slower pace; or say **\"pause the evening plan\"**.\n> - **Warm-up cards:** Why is ethics described as a gray zone in veterinary practice?::Because professional standards exist but cannot cover every situation, so individual judgment is still required. · In an ethical dilemma over treatment or euthanasia, who makes the final decision?::The veterinarian. · Which bioethics principle means 'do no harm'?::Non-maleficence.\n> - **Due this week:** nothing new; Dec 21 to 27 is the catch-up week. Next scheduled: [[FVT L05 - Identifying Medical Terminology]] (Wed 12/30). Overdue: [[IVT L03 - Professional Behavior in the Veterinary Field]] (Wed 11/18) · [[IVT L04 - Communication in the Veterinary Field]] (Sat 11/21) · [[IVT L05 - Working Within Legal Requirements]] (Wed 11/25) · [[IVT L06 - Recognizing Regulatory Agencies]] (Sat 11/28) · [[IVT L07 - Knowledge of Animal Behavior]] (Wed 12/2) · [[IVT L08 - Capstone]] (Sat 12/5) · [[FVT L01 - Providing High-Quality Patient Care]] (Wed 12/9) · [[FVT L02 - Obtaining Patient History]] (Sat 12/12) · [[FVT L03 - Restraining Animals]] (Wed 12/16) · [[FVT L04 - Providing Care for Animals]] (Sat 12/19).\n> - **Open questions:** none\n> - Six weeks in, and today the vault grew more than on any day since the first one. The lesson is built; the next move is yours, and it's a short one."
+  },
   {
    "date": "2026-12-19",
    "path": "05 Study Log/2026-12-19.md",
