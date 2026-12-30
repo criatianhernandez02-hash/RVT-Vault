@@ -7,7 +7,7 @@ tags: [rvt, lecture, communication]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-01-18
+target: 2027-01-10
 summary: Notes for Foundations of Veterinary Technology, section 6: Educating Clients.
 source: Penn Foster VET104LB, section 696579: Educating Clients
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET104LB, section 696579: Educating Clients
 > [!info] Section info
 > **Course:** [[Foundations of Veterinary Technology MOC|Foundations of Veterinary Technology]]
 > **Section:** 6 of 7 · Penn Foster section 696579
-> **Target:** Mon Jan 18, 2027 · Penn Foster's 6-month date: Fri Jan 8, 2027
+> **Target:** Sun Jan 10, 2027 · Penn Foster's 6-month date: Fri Jan 8, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

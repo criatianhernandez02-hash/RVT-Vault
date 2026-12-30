@@ -7,7 +7,7 @@ tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-03-20
+target: 2027-02-21
 summary: Notes for Animal Anatomy and Physiology 2, section 4: The Genitourinary Systems.
 source: Penn Foster VET116LD, section 696499: The Genitourinary Systems
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET116LD, section 696499: The Genitourinary Systems
 > [!info] Section info
 > **Course:** [[Animal Anatomy and Physiology 2 MOC|Animal Anatomy and Physiology 2]]
 > **Section:** 4 of 6 · Penn Foster section 696499
-> **Target:** Sat Mar 20, 2027 · Penn Foster's 6-month date: Tue Apr 20, 2027
+> **Target:** Sun Feb 21, 2027 · Penn Foster's 6-month date: Tue Apr 20, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

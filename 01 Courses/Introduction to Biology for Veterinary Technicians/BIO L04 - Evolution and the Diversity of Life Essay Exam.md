@@ -7,7 +7,7 @@ tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-02-06
+target: 2027-01-24
 summary: Review and exam note for Introduction to Biology for Veterinary Technicians: Evolution and the Diversity of Life Essay Exam.
 source: Penn Foster SCI121LD, section 696462: Evolution and the Diversity of Life Essay Exam
 ---
@@ -16,7 +16,7 @@ source: Penn Foster SCI121LD, section 696462: Evolution and the Diversity of Lif
 > [!info] Section info
 > **Course:** [[Introduction to Biology for Veterinary Technicians MOC|Introduction to Biology for Veterinary Technicians]]
 > **Section:** 4 of 7 · Penn Foster section 696462
-> **Target:** Sat Feb 6, 2027 · Penn Foster's 6-month date: Tue Feb 16, 2027
+> **Target:** Sun Jan 24, 2027 · Penn Foster's 6-month date: Tue Feb 16, 2027
 > **Textbook pages / media:** 
 
 > [!tip] Don't sit this exam until every lecture note below has a three-sentence summary and at least five flashcards.

@@ -14,15 +14,15 @@ Penn Foster's Veterinary Technician A.S. is four semesters, 66 credits, with Ext
 - Facts that outlive the course belong in `02 Topics`, linked from the section note. The section note is *where you learned it*; the topic note is *what you know*.
 - Dates and the study rhythm live in [[Semester 1 Pacing Plan]].
 
-## Semester 1 · Nov 9, 2026 → Sat Mar 27, 2027
+## Semester 1 · Nov 9, 2026 → Sat Feb 27, 2027
 | Code | Course | Penn Foster | Sections | Our target |
 | --- | --- | --- | --- | --- |
-| `IVT` | [[Introduction to Veterinary Technology MOC]] | VET103LB | 8 (+ Getting Started) | Nov 11 → Jan 4 |
-| `FVT` | [[Foundations of Veterinary Technology MOC]] | VET104LB | 7 | Jan 6 → Jan 20 |
-| `ILS` | [[Information Literacy MOC]] | ILS103LD | 3 | Jan 23 → Jan 27 |
-| `BIO` | [[Introduction to Biology for Veterinary Technicians MOC]] | SCI121LD | 7 | Jan 30 → Feb 13 |
-| `AP1` | [[Animal Anatomy and Physiology 1 MOC]] | VET115LD | 6 | Feb 17 → Mar 6 |
-| `AP2` | [[Animal Anatomy and Physiology 2 MOC]] | VET116LD | 6 | Mar 10 → Mar 27 |
+| `IVT` | [[Introduction to Veterinary Technology MOC]] | VET103LB | 8 (+ Getting Started) | Nov 11 → Jan 1 |
+| `FVT` | [[Foundations of Veterinary Technology MOC]] | VET104LB | 7 | Jan 2 → Jan 14 |
+| `ILS` | [[Information Literacy MOC]] | ILS103LD | 3 | Jan 15 → Jan 17 |
+| `BIO` | [[Introduction to Biology for Veterinary Technicians MOC]] | SCI121LD | 7 | Jan 21 → Jan 30 |
+| `AP1` | [[Animal Anatomy and Physiology 1 MOC]] | VET115LD | 6 | Jan 31 → Feb 13 |
+| `AP2` | [[Animal Anatomy and Physiology 2 MOC]] | VET116LD | 6 | Feb 14 → Feb 27 |
 
 Only `IVT` is unlocked right now; the others open as you finish each course. Every section already has a note waiting.
 

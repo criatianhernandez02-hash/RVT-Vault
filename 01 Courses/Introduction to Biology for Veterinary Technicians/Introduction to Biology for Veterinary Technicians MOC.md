@@ -9,20 +9,20 @@ summary: Map of the Introduction to Biology for Veterinary Technicians course (S
 
 **Semester 1 · Penn Foster `SCI121LD` · vault code `BIO` · 7 sections.** The science under anatomy and physiology: cells, genetics, evolution, the structure and function of living things, the body as a system, and ecology. The cell, structure-and-function and living-body lessons feed [[Anatomy and Physiology MOC]].
 
-**Our pace:** Jan 30 → Sat Feb 13, 2027 (Penn Foster's 6-month guide: Feb 1 → Tue Mar 2, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
+**Our pace:** Jan 21 → Sat Jan 30, 2027 (Penn Foster's 6-month guide: Feb 1 → Tue Mar 2, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
 
 Every section already has a note waiting: open it and type, the frontmatter is filled in. When you pass a section's exam, set its `status` to `evergreen`.
 
 ## Sections
 | # | Note | Target | Penn Foster | Read first |
 | -: | --- | --- | --- | --- |
-| 1 | [[BIO L01 - The Cell]] | Sat 1/30 | Mon 2/1 | — |
-| 2 | [[BIO L02 - Genetics and Inheritance]] | Mon 2/1 | Sat 2/6 | — |
-| 3 | [[BIO L03 - Evolution and the Diversity of Life]] | Wed 2/3 | Thu 2/11 | — |
-| 4 | [[BIO L04 - Evolution and the Diversity of Life Essay Exam]] | Sat 2/6 | Tue 2/16 | — |
-| 5 | [[BIO L05 - Structure and Function in Plants and Animals]] | Mon 2/8 | Sat 2/20 | — |
-| 6 | [[BIO L06 - The Living Body]] | Wed 2/10 | Thu 2/25 | — |
-| 7 | [[BIO L07 - Ecology]] | Sat 2/13 | Tue 3/2 | — |
+| 1 | [[BIO L01 - The Cell]] | Thu 1/21 | Mon 2/1 | — |
+| 2 | [[BIO L02 - Genetics and Inheritance]] | Fri 1/22 | Sat 2/6 | — |
+| 3 | [[BIO L03 - Evolution and the Diversity of Life]] | Sat 1/23 | Thu 2/11 | — |
+| 4 | [[BIO L04 - Evolution and the Diversity of Life Essay Exam]] | Sun 1/24 | Tue 2/16 | — |
+| 5 | [[BIO L05 - Structure and Function in Plants and Animals]] | Thu 1/28 | Sat 2/20 | — |
+| 6 | [[BIO L06 - The Living Body]] | Fri 1/29 | Thu 2/25 | — |
+| 7 | [[BIO L07 - Ecology]] | Sat 1/30 | Tue 3/2 | — |
 
 ## Topic notes and references this course feeds
 Facts that outlive the course live in `02 Topics`; the section note is where you learned it, the topic note is what you know.

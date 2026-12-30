@@ -7,7 +7,7 @@ tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-03-03
+target: 2027-02-12
 summary: Notes for Animal Anatomy and Physiology 1, section 5: Blood, Lymph, and Lymph Nodes.
 source: Penn Foster VET115LD, section 696488: Blood, Lymph, and Lymph Nodes
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET115LD, section 696488: Blood, Lymph, and Lymph Nodes
 > [!info] Section info
 > **Course:** [[Animal Anatomy and Physiology 1 MOC|Animal Anatomy and Physiology 1]]
 > **Section:** 5 of 6 · Penn Foster section 696488
-> **Target:** Wed Mar 3, 2027 · Penn Foster's 6-month date: Fri Mar 26, 2027
+> **Target:** Fri Feb 12, 2027 · Penn Foster's 6-month date: Fri Mar 26, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

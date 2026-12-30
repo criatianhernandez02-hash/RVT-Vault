@@ -7,7 +7,7 @@ tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-03-06
+target: 2027-02-13
 summary: Review and exam note for Animal Anatomy and Physiology 1: VET115 Final Exam.
 source: Penn Foster VET115LD, section 696489: VET115 Final Exam
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET115LD, section 696489: VET115 Final Exam
 > [!info] Section info
 > **Course:** [[Animal Anatomy and Physiology 1 MOC|Animal Anatomy and Physiology 1]]
 > **Section:** 6 of 6 · Penn Foster section 696489 · Penn Foster calls it *VET115 Final Exam*
-> **Target:** Sat Mar 6, 2027 · Penn Foster's 6-month date: Wed Mar 31, 2027
+> **Target:** Sat Feb 13, 2027 · Penn Foster's 6-month date: Wed Mar 31, 2027
 > **Textbook pages / media:** 
 
 > [!tip] Don't sit this exam until every lecture note below has a three-sentence summary and at least five flashcards.

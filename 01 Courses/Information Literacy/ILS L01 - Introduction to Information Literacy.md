@@ -7,7 +7,7 @@ tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-01-23
+target: 2027-01-15
 summary: Notes for Information Literacy, section 1: Introduction to Information Literacy.
 source: Penn Foster ILS103LD, section 355301: Introduction to Information Literacy
 ---
@@ -16,7 +16,7 @@ source: Penn Foster ILS103LD, section 355301: Introduction to Information Litera
 > [!info] Section info
 > **Course:** [[Information Literacy MOC|Information Literacy]]
 > **Section:** 1 of 3 · Penn Foster section 355301
-> **Target:** Sat Jan 23, 2027 · Penn Foster's 6-month date: Sun Jan 17, 2027
+> **Target:** Fri Jan 15, 2027 · Penn Foster's 6-month date: Sun Jan 17, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

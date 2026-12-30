@@ -7,7 +7,7 @@ tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-02-08
+target: 2027-01-28
 summary: Notes for Introduction to Biology for Veterinary Technicians, section 5: Structure and Function in Plants and Animals.
 source: Penn Foster SCI121LD, section 696477: Structure and Function in Plants and Animals
 ---
@@ -16,7 +16,7 @@ source: Penn Foster SCI121LD, section 696477: Structure and Function in Plants a
 > [!info] Section info
 > **Course:** [[Introduction to Biology for Veterinary Technicians MOC|Introduction to Biology for Veterinary Technicians]]
 > **Section:** 5 of 7 · Penn Foster section 696477
-> **Target:** Mon Feb 8, 2027 · Penn Foster's 6-month date: Sat Feb 20, 2027
+> **Target:** Thu Jan 28, 2027 · Penn Foster's 6-month date: Sat Feb 20, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

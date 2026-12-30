@@ -9,20 +9,20 @@ summary: Map of the Foundations of Veterinary Technology course (Semester 1, Pen
 
 **Semester 1 · Penn Foster `VET104LB` · vault code `FVT` · 7 sections.** The first nursing course: what high-quality patient care looks like, taking a patient history, restraint and handling, daily care, medical terminology, and educating clients. Feeds [[Animal Care and Nursing MOC]] and [[Communication and Professional Support MOC]]; the terminology lesson grows the [[Medical Terminology Glossary]].
 
-**Our pace:** Jan 6 → Wed Jan 20, 2027 (Penn Foster's 6-month guide: Dec 14 → Tue Jan 12, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
+**Our pace:** Jan 2 → Thu Jan 14, 2027 (Penn Foster's 6-month guide: Dec 14 → Tue Jan 12, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
 
 Every section already has a note waiting: open it and type, the frontmatter is filled in. When you pass a section's exam, set its `status` to `evergreen`.
 
 ## Sections
 | # | Note | Target | Penn Foster | Read first |
 | -: | --- | --- | --- | --- |
-| 1 | [[FVT L01 - Providing High-Quality Patient Care]] | Wed 1/6 | Mon 12/14 | [[Normal Values]] |
-| 2 | [[FVT L02 - Obtaining Patient History]] | Sat 1/9 | Sat 12/19 | — |
-| 3 | [[FVT L03 - Restraining Animals]] | Mon 1/11 | Thu 12/24 | — |
-| 4 | [[FVT L04 - Providing Care for Animals]] | Wed 1/13 | Tue 12/29 | [[Normal Values]] |
-| 5 | [[FVT L05 - Identifying Medical Terminology]] | Sat 1/16 | Sun 1/3 | [[Medical Terminology Glossary]] |
-| 6 | [[FVT L06 - Educating Clients]] | Mon 1/18 | Fri 1/8 | — |
-| 7 | [[FVT L07 - Capstone]] | Wed 1/20 | Tue 1/12 | — |
+| 1 | [[FVT L01 - Providing High-Quality Patient Care]] | Sat 1/2 | Mon 12/14 | [[Normal Values]] |
+| 2 | [[FVT L02 - Obtaining Patient History]] | Sun 1/3 | Sat 12/19 | — |
+| 3 | [[FVT L03 - Restraining Animals]] | Thu 1/7 | Thu 12/24 | — |
+| 4 | [[FVT L04 - Providing Care for Animals]] | Fri 1/8 | Tue 12/29 | [[Normal Values]] |
+| 5 | [[FVT L05 - Identifying Medical Terminology]] | Sat 1/9 | Sun 1/3 | [[Medical Terminology Glossary]] |
+| 6 | [[FVT L06 - Educating Clients]] | Sun 1/10 | Fri 1/8 | — |
+| 7 | [[FVT L07 - Capstone]] | Thu 1/14 | Tue 1/12 | — |
 
 ## Topic notes and references this course feeds
 Facts that outlive the course live in `02 Topics`; the section note is where you learned it, the topic note is what you know.
