@@ -6,8 +6,8 @@ vtne_domain:
 tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2027-01-27
+updated: 2026-12-29
+target: 2027-02-20
 summary: Notes for Introduction to Biology for Veterinary Technicians, section 3: Evolution and the Diversity of Life.
 source: Penn Foster SCI121LD, section 696461: Evolution and the Diversity of Life
 ---
@@ -16,7 +16,7 @@ source: Penn Foster SCI121LD, section 696461: Evolution and the Diversity of Lif
 > [!info] Section info
 > **Course:** [[Introduction to Biology for Veterinary Technicians MOC|Introduction to Biology for Veterinary Technicians]]
 > **Section:** 3 of 7 · Penn Foster section 696461
-> **Target:** Wed Jan 27, 2027 · Penn Foster's 6-month date: Thu Feb 11, 2027
+> **Target:** Sat Feb 20, 2027 · Penn Foster's 6-month date: Thu Feb 11, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

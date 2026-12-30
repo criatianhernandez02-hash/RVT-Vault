@@ -6,8 +6,8 @@ vtne_domain:
 tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2026-12-30
+updated: 2026-12-29
+target: 2027-01-23
 summary: Notes for Foundations of Veterinary Technology, section 5: Identifying Medical Terminology.
 source: Penn Foster VET104LB, section 696578: Identifying Medical Terminology
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET104LB, section 696578: Identifying Medical Terminology
 > [!info] Section info
 > **Course:** [[Foundations of Veterinary Technology MOC|Foundations of Veterinary Technology]]
 > **Section:** 5 of 7 · Penn Foster section 696578
-> **Target:** Wed Dec 30, 2026 · Penn Foster's 6-month date: Sun Jan 3, 2027
+> **Target:** Sat Jan 23, 2027 · Penn Foster's 6-month date: Sun Jan 3, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

@@ -6,7 +6,7 @@ vtne_domain: Communication and Professional Support
 tags: [rvt, lecture, communication]
 status: evergreen
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-29
 target: 2026-11-11
 summary: Notes for Introduction to Veterinary Technology, section 1: Working in the Veterinary Field.
 source: Penn Foster VET103LB, section 696566: Working in the Veterinary Field

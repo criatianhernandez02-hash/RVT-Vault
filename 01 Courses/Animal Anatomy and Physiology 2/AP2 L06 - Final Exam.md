@@ -6,8 +6,8 @@ vtne_domain: Anatomy and Physiology
 tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2027-03-24
+updated: 2026-12-29
+target: 2027-04-17
 summary: Review and exam note for Animal Anatomy and Physiology 2: VET116 Final Exam.
 source: Penn Foster VET116LD, section 696501: VET116 Final Exam
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET116LD, section 696501: VET116 Final Exam
 > [!info] Section info
 > **Course:** [[Animal Anatomy and Physiology 2 MOC|Animal Anatomy and Physiology 2]]
 > **Section:** 6 of 6 · Penn Foster section 696501 · Penn Foster calls it *VET116 Final Exam*
-> **Target:** Wed Mar 24, 2027 · Penn Foster's 6-month date: Fri Apr 30, 2027
+> **Target:** Sat Apr 17, 2027 · Penn Foster's 6-month date: Fri Apr 30, 2027
 > **Textbook pages / media:** 
 
 > [!tip] Don't sit this exam until every lecture note below has a three-sentence summary and at least five flashcards.

@@ -6,8 +6,8 @@ vtne_domain: Animal Care and Nursing
 tags: [rvt, lecture, nursing]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2026-12-16
+updated: 2026-12-29
+target: 2027-01-16
 summary: Notes for Foundations of Veterinary Technology, section 3: Restraining Animals.
 source: Penn Foster VET104LB, section 696576: Restraining Animals
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET104LB, section 696576: Restraining Animals
 > [!info] Section info
 > **Course:** [[Foundations of Veterinary Technology MOC|Foundations of Veterinary Technology]]
 > **Section:** 3 of 7 · Penn Foster section 696576
-> **Target:** Wed Dec 16, 2026 · Penn Foster's 6-month date: Thu Dec 24, 2026
+> **Target:** Sat Jan 16, 2027 · Penn Foster's 6-month date: Thu Dec 24, 2026
 > **Textbook pages / media:** 
 
 ## Before reading

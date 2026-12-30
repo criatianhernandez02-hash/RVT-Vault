@@ -6,8 +6,8 @@ vtne_domain:
 tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2027-01-16
+updated: 2026-12-29
+target: 2027-02-10
 summary: Notes for Information Literacy, section 3: Being an Ethical Researcher - Citation and Plagiarism.
 source: Penn Foster ILS103LD, section 355303: Being an Ethical Researcher: Citation and Plagiarism
 ---
@@ -16,7 +16,7 @@ source: Penn Foster ILS103LD, section 355303: Being an Ethical Researcher: Citat
 > [!info] Section info
 > **Course:** [[Information Literacy MOC|Information Literacy]]
 > **Section:** 3 of 3 · Penn Foster section 355303 · Penn Foster calls it *Being an Ethical Researcher: Citation and Plagiarism*
-> **Target:** Sat Jan 16, 2027 · Penn Foster's 6-month date: Wed Jan 27, 2027
+> **Target:** Wed Feb 10, 2027 · Penn Foster's 6-month date: Wed Jan 27, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

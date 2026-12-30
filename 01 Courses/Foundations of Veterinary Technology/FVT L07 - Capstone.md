@@ -6,8 +6,8 @@ vtne_domain:
 tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2027-01-06
+updated: 2026-12-29
+target: 2027-01-30
 summary: Review and exam note for Foundations of Veterinary Technology: Foundations of Veterinary Technology Capstone.
 source: Penn Foster VET104LB, section 696580: Foundations of Veterinary Technology Capstone
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET104LB, section 696580: Foundations of Veterinary Technolo
 > [!info] Section info
 > **Course:** [[Foundations of Veterinary Technology MOC|Foundations of Veterinary Technology]]
 > **Section:** 7 of 7 · Penn Foster section 696580 · Penn Foster calls it *Foundations of Veterinary Technology Capstone*
-> **Target:** Wed Jan 6, 2027 · Penn Foster's 6-month date: Tue Jan 12, 2027
+> **Target:** Sat Jan 30, 2027 · Penn Foster's 6-month date: Tue Jan 12, 2027
 > **Textbook pages / media:** 
 
 > [!tip] Don't sit this capstone until every lecture note below has a three-sentence summary and at least five flashcards.

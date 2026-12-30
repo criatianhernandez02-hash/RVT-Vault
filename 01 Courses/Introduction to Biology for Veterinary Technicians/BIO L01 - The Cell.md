@@ -6,8 +6,8 @@ vtne_domain: Anatomy and Physiology
 tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2027-01-20
+updated: 2026-12-29
+target: 2027-02-13
 summary: Notes for Introduction to Biology for Veterinary Technicians, section 1: The Cell.
 source: Penn Foster SCI121LD, section 696460: The Cell
 ---
@@ -16,7 +16,7 @@ source: Penn Foster SCI121LD, section 696460: The Cell
 > [!info] Section info
 > **Course:** [[Introduction to Biology for Veterinary Technicians MOC|Introduction to Biology for Veterinary Technicians]]
 > **Section:** 1 of 7 · Penn Foster section 696460
-> **Target:** Wed Jan 20, 2027 · Penn Foster's 6-month date: Mon Feb 1, 2027
+> **Target:** Sat Feb 13, 2027 · Penn Foster's 6-month date: Mon Feb 1, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

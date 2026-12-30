@@ -2,26 +2,26 @@
 type: moc
 course: Animal Anatomy and Physiology 2
 tags: [moc, rvt, anatomy]
-updated: 2026-11-09
+updated: 2026-12-29
 summary: Map of the Animal Anatomy and Physiology 2 course (Semester 1, Penn Foster VET116LD, code AP2): one note per section, with target dates from the pacing plan.
 ---
 # Animal Anatomy and Physiology 2 MOC
 
 **Semester 1 · Penn Foster `VET116LD` · vault code `AP2` · 6 sections.** The second half: immunity, heart and lungs, digestion, the urinary and reproductive systems, and how birds, amphibians and reptiles differ. Feeds [[Anatomy and Physiology MOC]] and [[Exotic Animal Medicine MOC]].
 
-**Our pace:** Mar 6 → Wed Mar 24, 2027 (Penn Foster's 6-month guide: Apr 5 → Fri Apr 30, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
+**Our pace:** Mar 31 → Sat Apr 17, 2027 (Penn Foster's 6-month guide: Apr 5 → Fri Apr 30, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
 
 Every section already has a note waiting: open it and type, the frontmatter is filled in. When you pass a section's exam, set its `status` to `evergreen`.
 
 ## Sections
 | # | Note | Target | Penn Foster | Read first |
 | -: | --- | --- | --- | --- |
-| 1 | [[AP2 L01 - Immunity and Defense]] | Sat 3/6 | Mon 4/5 | — |
-| 2 | [[AP2 L02 - The Cardiovascular and Respiratory System]] | Wed 3/10 | Sat 4/10 | [[Normal Values]] |
-| 3 | [[AP2 L03 - The Digestive System]] | Sat 3/13 | Thu 4/15 | — |
-| 4 | [[AP2 L04 - The Genitourinary Systems]] | Wed 3/17 | Tue 4/20 | — |
-| 5 | [[AP2 L05 - Avian, Amphibian, and Reptilian Anatomy and Physiology]] | Sat 3/20 | Sun 4/25 | — |
-| 6 | [[AP2 L06 - Final Exam]] | Wed 3/24 | Fri 4/30 | — |
+| 1 | [[AP2 L01 - Immunity and Defense]] | Wed 3/31 | Mon 4/5 | — |
+| 2 | [[AP2 L02 - The Cardiovascular and Respiratory System]] | Sat 4/3 | Sat 4/10 | [[Normal Values]] |
+| 3 | [[AP2 L03 - The Digestive System]] | Wed 4/7 | Thu 4/15 | — |
+| 4 | [[AP2 L04 - The Genitourinary Systems]] | Sat 4/10 | Tue 4/20 | — |
+| 5 | [[AP2 L05 - Avian, Amphibian, and Reptilian Anatomy and Physiology]] | Wed 4/14 | Sun 4/25 | — |
+| 6 | [[AP2 L06 - Final Exam]] | Sat 4/17 | Fri 4/30 | — |
 
 ## Topic notes and references this course feeds
 Facts that outlive the course live in `02 Topics`; the section note is where you learned it, the topic note is what you know.

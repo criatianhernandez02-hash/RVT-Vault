@@ -6,8 +6,8 @@ vtne_domain: Anatomy and Physiology
 tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2027-02-06
+updated: 2026-12-29
+target: 2027-03-03
 summary: Notes for Introduction to Biology for Veterinary Technicians, section 6: The Living Body.
 source: Penn Foster SCI121LD, section 696478: The Living Body
 ---
@@ -16,7 +16,7 @@ source: Penn Foster SCI121LD, section 696478: The Living Body
 > [!info] Section info
 > **Course:** [[Introduction to Biology for Veterinary Technicians MOC|Introduction to Biology for Veterinary Technicians]]
 > **Section:** 6 of 7 · Penn Foster section 696478
-> **Target:** Sat Feb 6, 2027 · Penn Foster's 6-month date: Thu Feb 25, 2027
+> **Target:** Wed Mar 3, 2027 · Penn Foster's 6-month date: Thu Feb 25, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

@@ -6,7 +6,7 @@ vtne_domain:
 tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-29
 target: 2026-11-09
 summary: Notes for Introduction to Veterinary Technology: Getting Started (course orientation).
 source: Penn Foster VET103LB, Introduction to Veterinary Technology, Getting Started

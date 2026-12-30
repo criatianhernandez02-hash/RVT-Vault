@@ -6,8 +6,8 @@ vtne_domain: Animal Care and Nursing
 tags: [rvt, lecture, nursing]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2026-12-02
+updated: 2026-12-29
+target: 2027-01-02
 summary: Notes for Introduction to Veterinary Technology, section 7: Knowledge of Animal Behavior.
 source: Penn Foster VET103LB, section 696572: Knowledge of Animal Behavior
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET103LB, section 696572: Knowledge of Animal Behavior
 > [!info] Section info
 > **Course:** [[Introduction to Veterinary Technology MOC|Introduction to Veterinary Technology]]
 > **Section:** 7 of 8 · Penn Foster section 696572
-> **Target:** Wed Dec 2, 2026 · Penn Foster's 6-month date: Sat Dec 5, 2026
+> **Target:** Sat Jan 2, 2027 · Penn Foster's 6-month date: Sat Dec 5, 2026
 > **Textbook pages / media:** 
 
 ## Before reading

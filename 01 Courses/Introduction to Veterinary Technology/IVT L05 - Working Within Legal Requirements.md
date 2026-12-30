@@ -4,9 +4,9 @@ course: Introduction to Veterinary Technology
 lesson: 5
 vtne_domain: Communication and Professional Support
 tags: [rvt, lecture, communication]
-status: seed
+status: evergreen
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-29
 target: 2026-11-25
 summary: Notes for Introduction to Veterinary Technology, section 5: Working Within Legal Requirements.
 source: Penn Foster VET103LB, section 696570: Working Within Legal Requirements
@@ -18,6 +18,7 @@ aliases: [Working with the VCPR]
 > **Course:** [[Introduction to Veterinary Technology MOC|Introduction to Veterinary Technology]]
 > **Section:** 5 of 8 · Penn Foster section 696570
 > **Target:** Wed Nov 25, 2026 · Penn Foster's 6-month date: Wed Nov 25, 2026
+> **Exam:** passed (reported 2026-12-29)
 > **Textbook pages / media:** 
 
 ## Before reading

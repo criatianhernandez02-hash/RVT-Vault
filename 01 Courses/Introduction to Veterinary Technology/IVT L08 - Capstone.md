@@ -6,8 +6,8 @@ vtne_domain:
 tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2026-12-05
+updated: 2026-12-29
+target: 2027-01-06
 summary: Review and exam note for Introduction to Veterinary Technology: Introduction to Veterinary Technology Capstone.
 source: Penn Foster VET103LB, section 696573: Introduction to Veterinary Technology Capstone
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET103LB, section 696573: Introduction to Veterinary Technol
 > [!info] Section info
 > **Course:** [[Introduction to Veterinary Technology MOC|Introduction to Veterinary Technology]]
 > **Section:** 8 of 8 · Penn Foster section 696573 · Penn Foster calls it *Introduction to Veterinary Technology Capstone*
-> **Target:** Sat Dec 5, 2026 · Penn Foster's 6-month date: Wed Dec 9, 2026
+> **Target:** Wed Jan 6, 2027 · Penn Foster's 6-month date: Wed Dec 9, 2026
 > **Textbook pages / media:** 
 
 > [!tip] Don't sit this capstone until every lecture note below has a three-sentence summary and at least five flashcards.

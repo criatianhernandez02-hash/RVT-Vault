@@ -6,8 +6,8 @@ vtne_domain: Animal Care and Nursing
 tags: [rvt, lecture, nursing]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2026-12-19
+updated: 2026-12-29
+target: 2027-01-20
 summary: Notes for Foundations of Veterinary Technology, section 4: Providing Care for Animals.
 source: Penn Foster VET104LB, section 696577: Providing Care for Animals
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET104LB, section 696577: Providing Care for Animals
 > [!info] Section info
 > **Course:** [[Foundations of Veterinary Technology MOC|Foundations of Veterinary Technology]]
 > **Section:** 4 of 7 · Penn Foster section 696577
-> **Target:** Sat Dec 19, 2026 · Penn Foster's 6-month date: Tue Dec 29, 2026
+> **Target:** Wed Jan 20, 2027 · Penn Foster's 6-month date: Tue Dec 29, 2026
 > **Textbook pages / media:** 
 
 ## Before reading

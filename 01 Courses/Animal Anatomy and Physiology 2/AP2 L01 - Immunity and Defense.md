@@ -6,8 +6,8 @@ vtne_domain: Anatomy and Physiology
 tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
-updated: 2026-11-09
-target: 2027-03-06
+updated: 2026-12-29
+target: 2027-03-31
 summary: Notes for Animal Anatomy and Physiology 2, section 1: Immunity and Defense.
 source: Penn Foster VET116LD, section 696496: Immunity and Defense
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET116LD, section 696496: Immunity and Defense
 > [!info] Section info
 > **Course:** [[Animal Anatomy and Physiology 2 MOC|Animal Anatomy and Physiology 2]]
 > **Section:** 1 of 6 · Penn Foster section 696496
-> **Target:** Sat Mar 6, 2027 · Penn Foster's 6-month date: Mon Apr 5, 2027
+> **Target:** Wed Mar 31, 2027 · Penn Foster's 6-month date: Mon Apr 5, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

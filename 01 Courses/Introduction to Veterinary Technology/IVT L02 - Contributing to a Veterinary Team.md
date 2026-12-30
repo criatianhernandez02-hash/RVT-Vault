@@ -6,7 +6,7 @@ vtne_domain: Communication and Professional Support
 tags: [rvt, lecture, communication]
 status: evergreen
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-12-29
 target: 2026-11-14
 summary: Notes for Introduction to Veterinary Technology, section 2: Contributing to a Veterinary Team.
 source: Penn Foster VET103LB, section 696567: Contributing to a Veterinary Team
