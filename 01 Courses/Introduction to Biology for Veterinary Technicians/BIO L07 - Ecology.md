@@ -7,7 +7,7 @@ tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-03-06
+target: 2027-02-13
 summary: Notes for Introduction to Biology for Veterinary Technicians, section 7: Ecology.
 source: Penn Foster SCI121LD, section 696463: Ecology
 ---
@@ -16,7 +16,7 @@ source: Penn Foster SCI121LD, section 696463: Ecology
 > [!info] Section info
 > **Course:** [[Introduction to Biology for Veterinary Technicians MOC|Introduction to Biology for Veterinary Technicians]]
 > **Section:** 7 of 7 · Penn Foster section 696463
-> **Target:** Sat Mar 6, 2027 · Penn Foster's 6-month date: Tue Mar 2, 2027
+> **Target:** Sat Feb 13, 2027 · Penn Foster's 6-month date: Tue Mar 2, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

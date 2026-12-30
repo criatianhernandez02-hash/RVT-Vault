@@ -7,7 +7,7 @@ tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-02-06
+target: 2027-01-25
 summary: Notes for Information Literacy, section 2: Searching for Resources.
 source: Penn Foster ILS103LD, section 355302: Searching for Resources
 ---
@@ -16,7 +16,7 @@ source: Penn Foster ILS103LD, section 355302: Searching for Resources
 > [!info] Section info
 > **Course:** [[Information Literacy MOC|Information Literacy]]
 > **Section:** 2 of 3 · Penn Foster section 355302
-> **Target:** Sat Feb 6, 2027 · Penn Foster's 6-month date: Fri Jan 22, 2027
+> **Target:** Mon Jan 25, 2027 · Penn Foster's 6-month date: Fri Jan 22, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

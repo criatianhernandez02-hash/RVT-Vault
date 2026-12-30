@@ -7,7 +7,7 @@ tags: [rvt, lecture, nursing]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-01-13
+target: 2027-01-09
 summary: Notes for Foundations of Veterinary Technology, section 2: Obtaining Patient History.
 source: Penn Foster VET104LB, section 696575: Obtaining Patient History
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET104LB, section 696575: Obtaining Patient History
 > [!info] Section info
 > **Course:** [[Foundations of Veterinary Technology MOC|Foundations of Veterinary Technology]]
 > **Section:** 2 of 7 · Penn Foster section 696575
-> **Target:** Wed Jan 13, 2027 · Penn Foster's 6-month date: Sat Dec 19, 2026
+> **Target:** Sat Jan 9, 2027 · Penn Foster's 6-month date: Sat Dec 19, 2026
 > **Textbook pages / media:** 
 
 ## Before reading

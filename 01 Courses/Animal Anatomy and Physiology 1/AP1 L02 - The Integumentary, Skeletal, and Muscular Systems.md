@@ -7,7 +7,7 @@ tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-03-13
+target: 2027-02-20
 summary: Notes for Animal Anatomy and Physiology 1, section 2: The Integumentary, Skeletal, and Muscular Systems.
 source: Penn Foster VET115LD, section 696485: The Integumentary, Skeletal, and Muscular Systems
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET115LD, section 696485: The Integumentary, Skeletal, and M
 > [!info] Section info
 > **Course:** [[Animal Anatomy and Physiology 1 MOC|Animal Anatomy and Physiology 1]]
 > **Section:** 2 of 6 · Penn Foster section 696485
-> **Target:** Sat Mar 13, 2027 · Penn Foster's 6-month date: Fri Mar 12, 2027
+> **Target:** Sat Feb 20, 2027 · Penn Foster's 6-month date: Fri Mar 12, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

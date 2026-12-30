@@ -7,7 +7,7 @@ tags: [rvt, lecture]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-02-17
+target: 2027-02-01
 summary: Notes for Introduction to Biology for Veterinary Technicians, section 2: Genetics and Inheritance.
 source: Penn Foster SCI121LD, section 696476: Genetics and Inheritance
 ---
@@ -16,7 +16,7 @@ source: Penn Foster SCI121LD, section 696476: Genetics and Inheritance
 > [!info] Section info
 > **Course:** [[Introduction to Biology for Veterinary Technicians MOC|Introduction to Biology for Veterinary Technicians]]
 > **Section:** 2 of 7 · Penn Foster section 696476
-> **Target:** Wed Feb 17, 2027 · Penn Foster's 6-month date: Sat Feb 6, 2027
+> **Target:** Mon Feb 1, 2027 · Penn Foster's 6-month date: Sat Feb 6, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

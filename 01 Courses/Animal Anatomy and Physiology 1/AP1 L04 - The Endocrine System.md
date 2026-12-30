@@ -7,7 +7,7 @@ tags: [rvt, lecture, anatomy]
 status: seed
 created: 2026-11-09
 updated: 2026-12-29
-target: 2027-03-20
+target: 2027-02-27
 summary: Notes for Animal Anatomy and Physiology 1, section 4: The Endocrine System.
 source: Penn Foster VET115LD, section 696487: The Endocrine System
 ---
@@ -16,7 +16,7 @@ source: Penn Foster VET115LD, section 696487: The Endocrine System
 > [!info] Section info
 > **Course:** [[Animal Anatomy and Physiology 1 MOC|Animal Anatomy and Physiology 1]]
 > **Section:** 4 of 6 · Penn Foster section 696487
-> **Target:** Sat Mar 20, 2027 · Penn Foster's 6-month date: Mon Mar 22, 2027
+> **Target:** Sat Feb 27, 2027 · Penn Foster's 6-month date: Mon Mar 22, 2027
 > **Textbook pages / media:** 
 
 ## Before reading

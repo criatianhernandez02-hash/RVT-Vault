@@ -9,16 +9,16 @@ summary: Map of the Information Literacy course (Semester 1, Penn Foster ILS103L
 
 **Semester 1 · Penn Foster `ILS103LD` · vault code `ILS` · 3 sections.** A short general-education course on finding, evaluating and citing sources. Not VTNE material, but the habits carry straight into this vault: every topic note ends with a Sources section, and being an ethical researcher is exactly the standard Claude is held to in `CLAUDE.md`.
 
-**Our pace:** Feb 3 → Wed Feb 10, 2027 (Penn Foster's 6-month guide: Jan 17 → Wed Jan 27, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
+**Our pace:** Jan 23 → Wed Jan 27, 2027 (Penn Foster's 6-month guide: Jan 17 → Wed Jan 27, 2027). The week-by-week schedule is in [[Semester 1 Pacing Plan]].
 
 Every section already has a note waiting: open it and type, the frontmatter is filled in. When you pass a section's exam, set its `status` to `evergreen`.
 
 ## Sections
 | # | Note | Target | Penn Foster | Read first |
 | -: | --- | --- | --- | --- |
-| 1 | [[ILS L01 - Introduction to Information Literacy]] | Wed 2/3 | Sun 1/17 | — |
-| 2 | [[ILS L02 - Searching for Resources]] | Sat 2/6 | Fri 1/22 | — |
-| 3 | [[ILS L03 - Being an Ethical Researcher - Citation and Plagiarism]] | Wed 2/10 | Wed 1/27 | — |
+| 1 | [[ILS L01 - Introduction to Information Literacy]] | Sat 1/23 | Sun 1/17 | — |
+| 2 | [[ILS L02 - Searching for Resources]] | Mon 1/25 | Fri 1/22 | — |
+| 3 | [[ILS L03 - Being an Ethical Researcher - Citation and Plagiarism]] | Wed 1/27 | Wed 1/27 | — |
 
 ## Topic notes and references this course feeds
 Facts that outlive the course live in `02 Topics`; the section note is where you learned it, the topic note is what you know.
